@@ -1,0 +1,89 @@
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { expect, test } from 'bun:test';
+import { detectLicense, origin, pack } from './lib';
+
+const sha = 'a'.repeat(40);
+const upstream = { repository: 'anthropics/official', commit: sha };
+
+function temporary(action: (directory: string) => void): void {
+  const directory = mkdtempSync(join(tmpdir(), 'plugins-test-'));
+  try {
+    action(directory);
+  } finally {
+    rmSync(directory, { recursive: true, force: true });
+  }
+}
+
+function entries(archive: Uint8Array): Record<string, { mode: number; body: string }> {
+  const data = Buffer.from(Bun.gunzipSync(archive));
+  const found: Record<string, { mode: number; body: string }> = {};
+  const text = (start: number, end: number) =>
+    data.toString('utf8', start, end).replace(/\0.*/s, '');
+  for (let offset = 0; offset < data.length && data[offset];) {
+    const size = parseInt(text(offset + 124, offset + 136), 8);
+    const prefix = text(offset + 345, offset + 500);
+    const name = text(offset, offset + 100);
+    found[prefix ? `${prefix}/${name}` : name] = {
+      mode: parseInt(text(offset + 100, offset + 108), 8),
+      body: data.toString('utf8', offset + 512, offset + 512 + size),
+    };
+    offset += 512 + Math.ceil(size / 512) * 512;
+  }
+  return found;
+}
+
+test('reads every source shape of the upstream marketplaces', () => {
+  expect(origin('./plugins/tool', upstream)).toEqual({ ...upstream, path: 'plugins/tool' });
+  expect(origin({ source: 'url', url: 'https://github.com/acme/tool.git', sha }, upstream)).toEqual(
+    {
+      repository: 'acme/tool',
+      commit: sha,
+      path: '',
+    }
+  );
+  expect(
+    origin({ source: 'git-subdir', url: 'acme/tool', path: './a/b/', ref: 'main' }, upstream)
+  ).toEqual({ repository: 'acme/tool', ref: 'main', path: 'a/b' });
+  expect(origin({ source: 'url', url: 'https://gitlab.com/acme/tool' }, upstream)).toBeUndefined();
+  expect(origin('../outside', upstream)).toBeUndefined();
+});
+
+test('recognises only permissive licenses', () => {
+  expect(detectLicense('Apache License\nVersion 2.0, January 2004')).toBe('Apache-2.0');
+  expect(detectLicense('MIT\n\nPermission is hereby granted, free of charge, to any')).toBe('MIT');
+  expect(detectLicense('Redistribution and use in source and binary forms')).toBe('BSD');
+  expect(detectLicense('GNU GENERAL PUBLIC LICENSE Version 2')).toBeUndefined();
+  expect(
+    detectLicense('Commons Clause. Permission is hereby granted, free of charge')
+  ).toBeUndefined();
+  expect(detectLicense('All rights reserved.')).toBeUndefined();
+});
+
+test('packs a folder with inner links, executable files and long paths', () => {
+  temporary(directory => {
+    const deep = `${'d'.repeat(60)}/${'e'.repeat(60)}`;
+    mkdirSync(join(directory, deep), { recursive: true });
+    writeFileSync(join(directory, deep, 'file'), 'deep');
+    writeFileSync(join(directory, 'run.sh'), 'run', { mode: 0o755 });
+    symlinkSync('run.sh', join(directory, 'alias'));
+    const found = entries(pack(directory, { LICENSE: 'text' }));
+    expect(found['alias']).toEqual({ mode: 0o755, body: 'run' });
+    expect(found[`${deep}/file`]?.body).toBe('deep');
+    expect(found['LICENSE']?.body).toBe('text');
+  });
+});
+
+test('refuses links that leave the folder and oversized packages', () => {
+  temporary(directory => {
+    const plugin = join(directory, 'plugin');
+    mkdirSync(plugin);
+    writeFileSync(join(directory, 'secret'), 'x');
+    symlinkSync('../secret', join(plugin, 'leak'));
+    expect(() => pack(plugin, {})).toThrow('link leaves the plugin folder');
+    rmSync(join(plugin, 'leak'));
+    writeFileSync(join(plugin, 'big'), Buffer.alloc(5 * 1024 * 1024 + 1));
+    expect(() => pack(plugin, {})).toThrow('larger than 5 MB');
+  });
+});

@@ -1,0 +1,8 @@
+WaveOS plugins
+
+Plugin names, descriptions and categories come from anthropics/claude-plugins-official
+and anthropics/knowledge-work-plugins. Their licenses are under upstream/.
+
+Files under artifacts/ are unmodified copies of third-party plugins, except that
+internal symbolic links are replaced by the files they point to. Each archive keeps
+its own license and notice files.

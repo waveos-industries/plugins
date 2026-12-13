@@ -1,0 +1,8 @@
+{
+  "name": "waveos-plugins",
+  "private": true,
+  "scripts": {
+    "generate": "bun scripts/generate.ts",
+    "test": "bun test scripts"
+  }
+}

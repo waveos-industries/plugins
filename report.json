@@ -1,0 +1,274 @@
+{
+  "listed": 284,
+  "copied": 254,
+  "excluded": [
+    {
+      "name": "activecampaign",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "aws-agents-for-devsecops",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "aws-core",
+      "reason": "over 5 MB; needs subfolder support"
+    },
+    {
+      "name": "aws-startup-advisor",
+      "reason": "over 5 MB; needs subfolder support"
+    },
+    {
+      "name": "azure",
+      "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
+    },
+    {
+      "name": "bigdata-com",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "bio-research",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "browser-use",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "carta-cap-table",
+      "reason": "over 5 MB; needs subfolder support"
+    },
+    {
+      "name": "carta-crm",
+      "reason": "over 5 MB; needs subfolder support"
+    },
+    {
+      "name": "carta-investors",
+      "reason": "over 5 MB; needs subfolder support"
+    },
+    {
+      "name": "claude-for-financial-advisors",
+      "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
+    },
+    {
+      "name": "claude-security",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "clay",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "code-modernization",
+      "reason": "over 5 MB; needs subfolder support"
+    },
+    {
+      "name": "codspeed",
+      "reason": "refused by WaveOS: wave: Extension archive entry codspeed-59cfc90540bb3717d8acf4ad03f7b5531c8e1a3d/CLAUDE.md has unsupported type Symlink; links and special files are not allowed"
+    },
+    {
+      "name": "context7",
+      "reason": "refused by WaveOS: wave: Endpoint credentials, query strings and fragments are prohibited; use the configured credential environment variable"
+    },
+    {
+      "name": "customer-support",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "databricks",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "datadog",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "deepeval",
+      "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
+    },
+    {
+      "name": "design",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "duende-skills",
+      "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
+    },
+    {
+      "name": "dynatrace",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "engineering",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "enterprise-search",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "finance",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "greptile",
+      "reason": "over 5 MB; needs subfolder support"
+    },
+    {
+      "name": "huggingface-skills",
+      "reason": "refused by WaveOS: wave: Endpoint credentials, query strings and fragments are prohibited; use the configured credential environment variable"
+    },
+    {
+      "name": "human-resources",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "hyperframes",
+      "reason": "refused by WaveOS: wave: Extension archive exceeds size limit"
+    },
+    {
+      "name": "informatica-for-claude-platform",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "jfrog",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "learn-with-coursera",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "legal",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "legalzoom",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "liquid-lsp",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "liquid-skills",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "logfire",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "logrocket",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "lovable",
+      "reason": "refused by WaveOS: wave: Endpoint credentials, query strings and fragments are prohibited; use the configured credential environment variable"
+    },
+    {
+      "name": "marketing",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "maven-bio",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "netsuite-ai-companion",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "netsuite-finance-analyst",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "netsuite-suitecloud",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "nvidia-skills",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "operations",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "posthog",
+      "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
+    },
+    {
+      "name": "product-management",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "productivity",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "sales",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "salesforce-development",
+      "reason": "over 5 MB; needs subfolder support"
+    },
+    {
+      "name": "sap-mdk-server",
+      "reason": "refused by WaveOS: wave: Extension archive exceeds size limit"
+    },
+    {
+      "name": "scandit-sdk",
+      "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
+    },
+    {
+      "name": "semgrep",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "sentry",
+      "reason": "refused by WaveOS: wave: Endpoint credentials, query strings and fragments are prohibited; use the configured credential environment variable"
+    },
+    {
+      "name": "sentry-cli",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "servicenow-sdk",
+      "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "small-business",
+      "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
+    },
+    {
+      "name": "sourcegraph",
+      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+    },
+    {
+      "name": "sumup",
+      "reason": "download failed"
+    },
+    {
+      "name": "supabase",
+      "reason": "refused by WaveOS: wave: Extension archive entry supabase-plugin-2c6d02d4565babe784103ee4d446a93ae9b24151/CLAUDE.md has unsupported type Symlink; links and special files are not a"
+    },
+    {
+      "name": "teamcity-cli",
+      "reason": "refused by WaveOS: wave: Extension archive entry teamcity-cli-ac6c1fd83300b2e42df48fcfff365ba03f73bb92/CLAUDE.md has unsupported type Symlink; links and special files are not allo"
+    },
+    {
+      "name": "wix",
+      "reason": "refused by WaveOS: wave: Extension archive entry skills-e2bc48ebb04d355aaa413cfdd55574ed6d0df969/antigravity/wix/skills/wix-app has unsupported type Symlink; links and special fil"
+    },
+    {
+      "name": "xcode",
+      "reason": "source is not on GitHub or leaves its repository"
+    },
+    {
+      "name": "zscaler",
+      "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
+    }
+  ]
+}
