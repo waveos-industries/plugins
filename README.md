@@ -6,7 +6,7 @@ The list is generated from the plugin marketplaces of [`anthropics/claude-plugin
 
 ## What WaveOS loads
 
-WaveOS loads the **skills** and **MCP servers** of a plugin, and asks for its `userConfig` values on install. Commands, agents and hooks are not loaded. A plugin with none of the two loaded parts is not listed.
+WaveOS loads the **skills**, **commands** and **MCP servers** of a plugin, and asks for its `userConfig` values on install. Commands are offered to the agent like skills; there is no `/` menu. Agents and hooks are not loaded. A plugin with none of the loaded parts is not listed.
 
 A plugin is third-party software that runs under your local account. Review the source and the MCP servers shown in the install dialog before you confirm. Passing the checks below is not a security audit. To report a problem, see [SECURITY.md](SECURITY.md).
 
