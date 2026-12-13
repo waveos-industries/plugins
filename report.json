@@ -1,5 +1,5 @@
 {
-  "listed": 281,
+  "listed": 300,
   "copied": 250,
   "excluded": [
     {
@@ -11,36 +11,16 @@
       "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "aws-core",
-      "reason": "over 5 MB; needs subfolder support"
-    },
-    {
       "name": "aws-startup-advisor",
-      "reason": "over 5 MB; needs subfolder support"
+      "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
     },
     {
       "name": "azure",
       "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
     },
     {
-      "name": "bigdata-com",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
-      "name": "browser-use",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
       "name": "carta-cap-table",
-      "reason": "over 5 MB; needs subfolder support"
-    },
-    {
-      "name": "carta-crm",
-      "reason": "over 5 MB; needs subfolder support"
-    },
-    {
-      "name": "carta-investors",
-      "reason": "over 5 MB; needs subfolder support"
+      "reason": "refused by WaveOS: wave: Failed reading extension archive: error decoding response body"
     },
     {
       "name": "clangd-lsp",
@@ -51,16 +31,8 @@
       "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
     },
     {
-      "name": "claude-security",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
-      "name": "clay",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
       "name": "code-modernization",
-      "reason": "over 5 MB; needs subfolder support"
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "code-review",
@@ -87,12 +59,8 @@
       "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "databricks",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
       "name": "deepeval",
-      "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
+      "reason": "refused by WaveOS: wave: Failed reading extension archive: error decoding response body"
     },
     {
       "name": "duende-skills",
@@ -109,10 +77,6 @@
     {
       "name": "gopls-lsp",
       "reason": "delivers nothing on WaveOS"
-    },
-    {
-      "name": "greptile",
-      "reason": "over 5 MB; needs subfolder support"
     },
     {
       "name": "hyperframes",
@@ -132,27 +96,15 @@
     },
     {
       "name": "learn-with-coursera",
-      "reason": "no free license; needs subfolder support"
+      "reason": "refused by WaveOS: wave: No extension.toml or plugin.json found in /private/var/folders/gk/nd7nzjcj7kv4_9m8y8dkl2840000gn/T/waveos-plugins-FoNCrj/.waveos/extensions/store/907aae46"
     },
     {
       "name": "learning-output-style",
       "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "legalzoom",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
       "name": "liquid-lsp",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
-      "name": "liquid-skills",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
-      "name": "logrocket",
-      "reason": "no free license; needs subfolder support"
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "lovable",
@@ -163,28 +115,8 @@
       "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "maven-bio",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
       "name": "mcp-tunnels",
       "reason": "delivers nothing on WaveOS"
-    },
-    {
-      "name": "netsuite-ai-companion",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
-      "name": "netsuite-finance-analyst",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
-      "name": "netsuite-suitecloud",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
-      "name": "nvidia-skills",
-      "reason": "no free license; needs subfolder support"
     },
     {
       "name": "php-lsp",
@@ -216,11 +148,11 @@
     },
     {
       "name": "salesforce-development",
-      "reason": "over 5 MB; needs subfolder support"
+      "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
     },
     {
       "name": "sap-mdk-server",
-      "reason": "refused by WaveOS: wave: Failed reading extension archive: error decoding response body"
+      "reason": "refused by WaveOS: wave: Extension archive exceeds size limit"
     },
     {
       "name": "scandit-sdk",
@@ -232,15 +164,7 @@
     },
     {
       "name": "semgrep",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
-      "name": "sentry-cli",
-      "reason": "no free license; needs subfolder support"
-    },
-    {
-      "name": "servicenow-sdk",
-      "reason": "no free license; needs subfolder support"
+      "reason": "refused by WaveOS: wave: Failed reading extension archive: error decoding response body"
     },
     {
       "name": "small-business",
@@ -280,7 +204,7 @@
     },
     {
       "name": "zscaler",
-      "reason": "refused by WaveOS: wave: Failed reading extension archive: error decoding response body"
+      "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
     }
   ]
 }

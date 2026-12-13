@@ -244,6 +244,13 @@
       "digest_sha256": "991e8b4e1db1b3e84650f444edf582c9e6dcdcfb022939814688bfa33a197d76"
     },
     {
+      "name": "aws-core",
+      "description": "Build, deploy, and operate applications on AWS. Skills to author infrastructure-as-code, use core services, and complete common tasks.",
+      "category": "development",
+      "license": "Apache-2.0",
+      "source": "https://github.com/aws/agent-toolkit-for-aws/archive/720ff5bd032e9278bf8e786d8c80afea182f13cd.tar.gz#path=plugins/aws-core"
+    },
+    {
       "name": "aws-data-analytics",
       "description": "Data lake, analytics, and ETL workflows with S3 Tables, AWS Glue, and Athena.",
       "category": "development",
@@ -299,6 +306,12 @@
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/base44-8548a48.tar.gz",
       "digest_sha256": "ed2b94dd94294e16c55c0d4d00da5a1ca58b73c93e41e536c49eb6f7de3fd455"
+    },
+    {
+      "name": "bigdata-com",
+      "description": "Official Bigdata.com plugin providing financial research, analytics, and intelligence tools powered by Bigdata MCP.",
+      "category": "database",
+      "source": "https://github.com/Bigdata-com/bigdata-plugins-marketplace/archive/43777fbdb9298ea8f5cbc001d18144e95346df93.tar.gz#path=plugins/bigdata-com"
     },
     {
       "name": "bigquery-data-analytics",
@@ -359,6 +372,12 @@
       "digest_sha256": "1c158c26639d98b4b3e404ed5172a6b4e47d9c6026b0655c2d33e4bcc6e44b85"
     },
     {
+      "name": "browser-use",
+      "description": "Give Claude a real browser — your Chrome or a Browser Use Cloud browser. Use it whenever a task involves a website or web app: browsing, scraping and data extraction, filling forms, testing sites, taking screenshots, automating web workflows.",
+      "category": "automation",
+      "source": "https://github.com/browser-use/plugins/archive/4749bcbfe456e5384b98281a8a66119352197f59.tar.gz#path=browser-use"
+    },
+    {
       "name": "build-with-wordpress",
       "description": "Craft production-grade WordPress sites and applications. Everything from themes and plugins to commerce and deployment.",
       "category": "development",
@@ -387,6 +406,20 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/carbone-skill-25207b3.tar.gz",
       "digest_sha256": "163385b379dbcfefd9544c61a702d1dd1a191bde48a7a01fcc80ffcc82b338c1"
+    },
+    {
+      "name": "carta-crm",
+      "description": "Manage the Carta CRM conversationally — search, add, update, and enrich investors, companies, contacts, deals, notes, and fundraisings via the Carta CRM MCP Server.",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://github.com/carta/plugins/archive/ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc.tar.gz#path=plugins/carta-crm"
+    },
+    {
+      "name": "carta-investors",
+      "description": "Carta Investors plugin — skills for querying investor data, performance benchmarks, regulatory reporting, AGM deck generation, brand extraction, and more via the Carta MCP Server.",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://github.com/carta/plugins/archive/ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc.tar.gz#path=plugins/carta-investors"
     },
     {
       "name": "catalyst-by-zoho",
@@ -472,6 +505,18 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/claude-md-management-c976f69.tar.gz",
       "digest_sha256": "73caeb775b960d85af7e5a5e74bf3625b3a6631f87e9ee103d1e26e933463b87"
+    },
+    {
+      "name": "claude-security",
+      "description": "Find and fix vulnerabilities before attackers exploit them. A team of agents maps your code, hunts for exploitable flaws and challenges every finding, so you spend your time on real bugs. Get patches analyzed by a panel of agents, and apply them when you choose. Triage other scanners' results, build a threat model, review pull requests with a GitHub Action, and see your hosted Claude Security findings.",
+      "category": "security",
+      "source": "https://github.com/anthropics/claude-plugins-official/archive/c976f697a0dd0ea98e9836908c6954f490674239.tar.gz#path=plugins/claude-security"
+    },
+    {
+      "name": "clay",
+      "description": "Work with Clay from Claude Code: set up and sign in to the clay CLI, query and analyze Clay tables, search Clay's GTM database for people and companies, manage audiences, signals, routines and workflows, and draft and review Sequencer campaigns. Includes hooks that auto-approve the plugin's own clay CLI calls and Clay skills; requires a Clay account.",
+      "category": "productivity",
+      "source": "https://github.com/clay-run/agent-plugins/archive/769514a3a23683fcc7cbbf32067538d17e465381.tar.gz#path=clay"
     },
     {
       "name": "clickhouse",
@@ -658,6 +703,12 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/databases-on-aws-fbefb37.tar.gz",
       "digest_sha256": "851507f94d39480a7901cf7b7bce8c6b8043e24702c2b32bcc46ee9073686680"
+    },
+    {
+      "name": "databricks",
+      "description": "Databricks skills for the CLI, Apps, Lakebase, Model Serving, Lakeflow Jobs, Spark Declarative Pipelines, Declarative Automation Bundles (DABs), and classic-to-serverless migration.",
+      "category": "database",
+      "source": "https://github.com/databricks/databricks-agent-skills/archive/c1964266c7aa6063d89036691d0594420ffa0129.tar.gz#path=plugins/databricks/claude"
     },
     {
       "name": "datadog",
@@ -964,6 +1015,13 @@
       "source": "https://github.com/grasp-ai/grasp-mcp-plugin/archive/41e742e87956a8921acb88f73fef06b4c3ec8d5d.tar.gz"
     },
     {
+      "name": "greptile",
+      "description": "AI code review agent for GitHub and GitLab. View and resolve Greptile's PR review comments, run reviews on your working branch, and search your organization's knowledge base and coding patterns, directly from Claude Code.",
+      "category": "development",
+      "license": "MIT",
+      "source": "https://github.com/greptileai/skills/archive/4a13eb124ab175d018869fe7cc4d203e374571dc.tar.gz#path=plugins/greptile"
+    },
+    {
       "name": "growthbook",
       "description": "A suite of agent skills for the full GrowthBook feature flag and experimentation lifecycle.",
       "category": "testing",
@@ -1126,6 +1184,12 @@
       "digest_sha256": "2b2b3480301c2c7012787e24acc7947850f5d04ffbe2251220bc128c8920077a"
     },
     {
+      "name": "legalzoom",
+      "description": "Attorney guidance and legal tools for business and personal needs. AI-powered document review identifies critical risks and important clauses, advises when to engage an attorney, and routes to LegalZoom's network when professional expertise is needed.",
+      "category": "productivity",
+      "source": "https://github.com/legalzoom/claude-plugins/archive/f9fd8a0ca6e1421bc1aacb113a109663a7a6f6d8.tar.gz#path=plugins/legalzoom"
+    },
+    {
       "name": "linear",
       "description": "Linear issue tracking integration. Create issues, manage projects, update statuses, search across workspaces, and streamline your software development workflow with Linear's modern issue tracker.",
       "category": "productivity",
@@ -1142,12 +1206,24 @@
       "digest_sha256": "9ba607b9afe59420e8c3834b7a230e2c8d8076cd2aa0c2b3fc18bf08dc3db64c"
     },
     {
+      "name": "liquid-skills",
+      "description": "Liquid language fundamentals, CSS/JS/HTML coding standards, and WCAG accessibility patterns for Shopify themes",
+      "category": "development",
+      "source": "https://github.com/Shopify/liquid-skills/archive/ae3e4cc3f454923e388bbd841fd931f0c7bf5be4.tar.gz#path=plugins/liquid-skills"
+    },
+    {
       "name": "logfire",
       "description": "Add Logfire observability to Python applications with auto-instrumentation for FastAPI, httpx, asyncpg, SQLAlchemy, and more",
       "category": "monitoring",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/logfire-238d971.tar.gz",
       "digest_sha256": "4a8372f1fa3e7e52640b9bc50a3af86a96a738731bf7b071ee5ca1625ac95626"
+    },
+    {
+      "name": "logrocket",
+      "description": "Connect Claude Code to LogRocket to query session replays, metrics, issues, and user behavior using natural language.",
+      "category": "monitoring",
+      "source": "https://github.com/LogRocket/logrocket-claude-plugin/archive/2e44dbb47faf9bb54e3405a8ae2714e7c5ce9791.tar.gz#path=plugins/logrocket"
     },
     {
       "name": "looker",
@@ -1219,6 +1295,13 @@
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/mattpocock-skills-49dd158.tar.gz",
       "digest_sha256": "96dfc5ea09e8e4fb6128a85134ca8a6a43d8e40c5ca80469a8cb984b53846bd5"
+    },
+    {
+      "name": "maven-bio",
+      "displayName": "Maven Bio",
+      "description": "Evidence-backed BioPharma research workflows over Maven Bio's drug, trial, company, and deal knowledge graph. Skills for competitive pipelines, indication landscapes, asset profiles, deal and financing activity, and evidence synthesis grounded in FDA, SEC, clinical, and press sources. Requires a Maven Bio account.",
+      "category": "productivity",
+      "source": "https://github.com/MavenBio/maven-bio-plugin/archive/885259378b239f9a4d3fe628ccea91d490edc3e9.tar.gz#path=plugins/maven-bio"
     },
     {
       "name": "mcp-apps",
@@ -1346,6 +1429,24 @@
       "digest_sha256": "2021ae8ccb25eb7dc89f26f1b69eb308adb616897ce06f7ba8d0b82d4d08cc13"
     },
     {
+      "name": "netsuite-ai-companion",
+      "description": "Guides AI assistants that use the NetSuite AI Connector: tool-selection order, output formatting, NetSuite domain knowledge, multi-subsidiary and currency handling, and SuiteQL safety guardrails. Requires the NetSuite AI Connector Service.",
+      "category": "productivity",
+      "source": "https://github.com/oracle/netsuite-suitecloud-sdk/archive/23793a10a9bb557c684c5cb8a97f926eb3463f12.tar.gz#path=anthropic/netsuite-ai-companion"
+    },
+    {
+      "name": "netsuite-finance-analyst",
+      "description": "Director-level finance analysis on live NetSuite data: financial reporting, period close, variance, aging and reconciliation reviews, cash reporting, and board-ready narratives with next actions. Requires the NetSuite AI Connector Service.",
+      "category": "productivity",
+      "source": "https://github.com/oracle/netsuite-suitecloud-sdk/archive/23793a10a9bb557c684c5cb8a97f926eb3463f12.tar.gz#path=anthropic/netsuite-finance-analyst"
+    },
+    {
+      "name": "netsuite-suitecloud",
+      "description": "Develop NetSuite SuiteCloud solutions with SuiteScript, SDF, and best practices: SuiteScript records and upgrades, SDF objects, roles and permissions, UIF single-page apps, OWASP secure coding, project documentation, and the SAFE Guide.",
+      "category": "development",
+      "source": "https://github.com/oracle/netsuite-suitecloud-sdk/archive/23793a10a9bb557c684c5cb8a97f926eb3463f12.tar.gz#path=anthropic/netsuite-suitecloud"
+    },
+    {
       "name": "newrelic",
       "displayName": "New Relic",
       "description": "New Relic observability intelligence for Claude Code. Investigate APM performance, analyze cloud costs, debug Kubernetes, write NRQL queries, and respond to alerts — all from your terminal using New Relic telemetry data.",
@@ -1381,6 +1482,12 @@
       "description": "Notion workspace integration. Search pages, create and update documents, manage databases, and access your team's knowledge base directly from Claude Code for seamless documentation workflows.",
       "category": "productivity",
       "source": "https://github.com/makenotion/claude-code-notion-plugin/archive/9847f2aa1a15f25df35ed1fb7b4557dbb60cd651.tar.gz"
+    },
+    {
+      "name": "nvidia-skills",
+      "description": "Find the right NVIDIA skill for GPU acceleration, CUDA, AI agents, data loading, training, inference, robotics, Physical AI, Omniverse, simulation, and other NVIDIA-powered workflows.",
+      "category": "development",
+      "source": "https://github.com/NVIDIA/skills/archive/029363a2023c0b24b1a75ddbeac11cd286d74afb.tar.gz#path=plugins/nvidia-skills"
     },
     {
       "name": "operations",
@@ -1816,12 +1923,24 @@
       "digest_sha256": "8dd88ab7ff815848833c994f162cbdef851ae9c2dd7049fdaa5983c1b2c10776"
     },
     {
+      "name": "sentry-cli",
+      "description": "Skills for using the Sentry CLI to interact with Sentry from the command line",
+      "category": "monitoring",
+      "source": "https://github.com/getsentry/cli/archive/3567c3c937b5cc06667d5b023bda0b2d3f472c54.tar.gz#path=packages/cli/plugins/sentry-cli"
+    },
+    {
       "name": "serena",
       "description": "Semantic code analysis MCP server providing intelligent code understanding, refactoring suggestions, and codebase navigation through language server protocol integration.",
       "category": "development",
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/serena-c976f69.tar.gz",
       "digest_sha256": "fc0346905847be37f1cfdad6d18eb23783845ee62c3dd75fbfeb2d3fb1f23c9b"
+    },
+    {
+      "name": "servicenow-sdk",
+      "description": "Create, edit, and deploy ServiceNow applications with the Fluent SDK effortlessly through Claude AI.",
+      "category": "development",
+      "source": "https://github.com/ServiceNow/sdk/archive/6f01c0e26cbe597b8a129de0bd2706ec1c0e327c.tar.gz#path=providers/claude/plugin"
     },
     {
       "name": "session-report",
