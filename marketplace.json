@@ -408,6 +408,13 @@
       "digest_sha256": "163385b379dbcfefd9544c61a702d1dd1a191bde48a7a01fcc80ffcc82b338c1"
     },
     {
+      "name": "carta-cap-table",
+      "description": "Carta Cap Table plugin — skills and hooks for querying cap tables, grants, SAFEs, 409A valuations, waterfall scenarios, and more",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://github.com/carta/plugins/archive/ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc.tar.gz#path=plugins/carta-cap-table"
+    },
+    {
       "name": "carta-crm",
       "description": "Manage the Carta CRM conversationally — search, add, update, and enrich investors, companies, contacts, deals, notes, and fundraisings via the Carta CRM MCP Server.",
       "category": "productivity",
@@ -1913,6 +1920,12 @@
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/searchfit-seo-c324a2e.tar.gz",
       "digest_sha256": "82fd2f50269d6eb52a562e59d4a0316a22a4f01541524f82d0e2d64279ee37c0"
+    },
+    {
+      "name": "semgrep",
+      "description": "Semgrep catches security vulnerabilities in real-time and guides Claude to write secure code from the start.",
+      "category": "security",
+      "source": "https://github.com/semgrep/mcp-marketplace/archive/b58f407c6ac0f5fe47dee8301602f2e290a8ecfb.tar.gz#path=plugin"
     },
     {
       "name": "sentry",

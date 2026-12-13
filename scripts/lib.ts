@@ -1,6 +1,7 @@
 import { lstatSync, readFileSync, readdirSync, realpathSync, statSync } from 'node:fs';
 import { join, sep } from 'node:path';
 
+export const published = 'https://raw.githubusercontent.com/waveos-industries/plugins/main';
 const maxBytes = 5 * 1024 * 1024;
 const maxFiles = 2000;
 
@@ -42,6 +43,10 @@ export function origin(
 
 export function delivers(preview: { manifest: { skills: unknown[]; mcp_servers: unknown[] } }) {
   return preview.manifest.skills.length > 0 || preview.manifest.mcp_servers.length > 0;
+}
+
+export function transient(error: string) {
+  return /Failed to download|Failed reading extension archive|returned HTTP (429|5\d\d)/.test(error);
 }
 
 export function detectLicense(text: string): string | undefined {

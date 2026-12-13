@@ -1,5 +1,5 @@
 {
-  "listed": 300,
+  "listed": 302,
   "copied": 250,
   "excluded": [
     {
@@ -17,10 +17,6 @@
     {
       "name": "azure",
       "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
-    },
-    {
-      "name": "carta-cap-table",
-      "reason": "refused by WaveOS: wave: Failed reading extension archive: error decoding response body"
     },
     {
       "name": "clangd-lsp",
@@ -60,7 +56,7 @@
     },
     {
       "name": "deepeval",
-      "reason": "refused by WaveOS: wave: Failed reading extension archive: error decoding response body"
+      "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
     },
     {
       "name": "duende-skills",
@@ -96,7 +92,7 @@
     },
     {
       "name": "learn-with-coursera",
-      "reason": "refused by WaveOS: wave: No extension.toml or plugin.json found in /private/var/folders/gk/nd7nzjcj7kv4_9m8y8dkl2840000gn/T/waveos-plugins-FoNCrj/.waveos/extensions/store/907aae46"
+      "reason": "refused by WaveOS: wave: No extension.toml or plugin.json found in ./.waveos/extensions/store/907aae46c90452f050d997b3b4fa59630af9b018c325c73f4914fed07d6515ad"
     },
     {
       "name": "learning-output-style",
@@ -161,10 +157,6 @@
     {
       "name": "security-guidance",
       "reason": "delivers nothing on WaveOS"
-    },
-    {
-      "name": "semgrep",
-      "reason": "refused by WaveOS: wave: Failed reading extension archive: error decoding response body"
     },
     {
       "name": "small-business",
