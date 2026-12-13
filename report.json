@@ -1,6 +1,6 @@
 {
-  "listed": 312,
-  "copied": 259,
+  "listed": 348,
+  "copied": 262,
   "excluded": [
     {
       "name": "aws-startup-advisor",
@@ -83,6 +83,14 @@
       "reason": "delivers nothing on WaveOS"
     },
     {
+      "name": "outlook-calendar",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
+      "name": "outlook-email",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
       "name": "php-lsp",
       "reason": "delivers nothing on WaveOS"
     },
@@ -119,6 +127,10 @@
       "reason": "delivers nothing on WaveOS"
     },
     {
+      "name": "sharepoint",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
       "name": "small-business",
       "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
     },
@@ -137,6 +149,10 @@
     {
       "name": "teamcity-cli",
       "reason": "refused by WaveOS: wave: Extension archive entry teamcity-cli-ac6c1fd83300b2e42df48fcfff365ba03f73bb92/CLAUDE.md has unsupported type Symlink; links and special files are not allo"
+    },
+    {
+      "name": "teams",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "theme-examples",

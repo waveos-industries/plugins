@@ -5,7 +5,10 @@ It does not cover third-party content, which keeps its own license and terms.
 
 Plugin names, descriptions and categories in marketplace.json come from
 anthropics/claude-plugins-official and anthropics/knowledge-work-plugins, both
-under the Apache License 2.0. Their license files are under upstream/.
+under the Apache License 2.0, and from openai/plugins. Their license files are
+under upstream/. openai/plugins has no license file at its root: a plugin of that
+repository is copied only when its own folder carries a permissive license, and
+otherwise it points to the publisher's archive.
 
 Files under artifacts/ are unmodified copies of third-party plugins, except that
 internal symbolic links are replaced by the files they point to, and the LICENSE

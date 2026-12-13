@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { expect, test } from 'bun:test';
 import { problems } from './check';
 import { applyIcons, imageExtension, outOfQuota } from './icons';
-import { delivers, detectLicense, origin, pack, published, transient } from './lib';
+import { category, codexDetails, delivers, detectLicense, origin, pack, published, transient } from './lib';
 
 const sha = 'a'.repeat(40);
 const upstream = { repository: 'anthropics/official', commit: sha };
@@ -50,6 +50,23 @@ test('reads every source shape of the upstream marketplaces', () => {
   ).toEqual({ repository: 'acme/tool', ref: 'main', path: 'a/b' });
   expect(origin({ source: 'url', url: 'https://gitlab.com/acme/tool' }, upstream)).toBeUndefined();
   expect(origin('../outside', upstream)).toBeUndefined();
+});
+
+test('reads local sources and Codex manifests', () => {
+  expect(origin({ source: 'local', path: './plugins/x' }, upstream)).toEqual({
+    ...upstream,
+    path: 'plugins/x',
+  });
+  expect(origin({ source: 'local', path: '../x' }, upstream)).toBeUndefined();
+  expect(
+    codexDetails('{"description":"d","interface":{"displayName":"N","shortDescription":"s"}}')
+  ).toEqual({ displayName: 'N', description: 'd' });
+  expect(codexDetails('{"interface":{"shortDescription":"s"}}')).toEqual({
+    displayName: undefined,
+    description: 's',
+  });
+  expect(codexDetails('not json')).toEqual({});
+  expect(codexDetails(undefined)).toEqual({});
 });
 
 test('recognises only permissive licenses', () => {
@@ -217,4 +234,11 @@ test('stops when the API quota is used up', () => {
     outOfQuota(new Response('', { status: 403, headers: { 'x-ratelimit-remaining': '0' } }))
   ).toBe(true);
   expect(outOfQuota(new Response('', { status: 403 }))).toBe(false);
+});
+
+test('maps upstream categories to the ones of the catalog', () => {
+  expect(category('Developer Tools')).toBe('development');
+  expect(category('Creativity')).toBe('design');
+  expect(category('Finance')).toBe('finance');
+  expect(category(undefined)).toBeUndefined();
 });
