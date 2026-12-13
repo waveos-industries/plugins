@@ -10,6 +10,15 @@
       "digest_sha256": "d4a7a956e5a4513f3555f3b484cee152635010e9c696f9eb611af68c0cb8bded"
     },
     {
+      "name": "activecampaign",
+      "displayName": "ActiveCampaign",
+      "description": "Marketing automation, CRM, and email marketing powered by ActiveCampaign. Manage contacts, campaigns, automations, deals, and get AI-powered marketing insights — all from Claude.",
+      "category": "productivity",
+      "license": "MIT",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/activecampaign-0ff8587.tar.gz",
+      "digest_sha256": "42cb966e09d0e0c7151397ca24ae8f04aa97fc651c375a1b94990bcbff733b9e"
+    },
+    {
       "name": "adobe-for-creativity",
       "description": "Harness Adobe's creative AI-powered tools to edit images, automate design workflows, and bring creative visions to life — from background removal to vectorization and professional retouching.",
       "category": "design",
@@ -19,19 +28,12 @@
     },
     {
       "name": "adspirer-ads-agent",
+      "displayName": "Adspirer",
       "description": "Cross-platform ad management for Google Ads, Meta Ads, TikTok Ads, and LinkedIn Ads. 91 tools for keyword research, campaign creation, performance analysis, and budget optimization.",
       "category": "productivity",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/adspirer-ads-agent-e3067ce.tar.gz",
       "digest_sha256": "2c8ad35bd8675c9efd15634ceb6314637f2e9c710c82ce7dd2276362fdb2faad"
-    },
-    {
-      "name": "agent-sdk-dev",
-      "description": "Development kit for working with the Claude Agent SDK",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/agent-sdk-dev-c976f69.tar.gz",
-      "digest_sha256": "eb9a8f37539b8f4ed6e40fd2641df8086aea92a47f515174a06abf868562b3d4"
     },
     {
       "name": "agentforce-adlc",
@@ -43,7 +45,9 @@
     },
     {
       "name": "ai-firstify",
+      "displayName": "AI-Firstify",
       "description": "AI-first project auditor and re-engineer based on the 9 design principles and 7 design patterns from the TechWolf AI-First Bootcamp",
+      "category": "development",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/ai-firstify-f6380c9.tar.gz",
       "digest_sha256": "348f5dcf91f528d44bbc182c2f38af1157fc65f055d03b793e60b269e40d1501"
@@ -51,12 +55,14 @@
     {
       "name": "ai-plugins",
       "description": "Set up endorctl and use Endor Labs to scan, prioritize, and fix security risks across your software supply chain",
+      "category": "security",
       "license": "MIT",
       "source": "https://github.com/endorlabs/ai-plugins/archive/2de00883bd2be8b8578b46ab09baf2c8731376de.tar.gz"
     },
     {
       "name": "aikido",
       "description": "Aikido Security scanning for Claude Code — SAST, secrets, and IaC vulnerability detection powered by the Aikido MCP server.",
+      "category": "security",
       "source": "https://github.com/AikidoSec/aikido-claude-plugin/archive/e72df7749ff54736bc1a6b57acff0c7799c9bda7.tar.gz"
     },
     {
@@ -69,6 +75,7 @@
     },
     {
       "name": "airwallex-agentos",
+      "displayName": "Airwallex",
       "description": "Bring Airwallex's global financial infrastructure to Claude. Orchestrate actions across your account in plain language, e.g., set up invoices from a PO, onboard suppliers from invoices, and check current cash position across currencies. AgentOS bundles pre-built finance Skills with MCP servers. A public CLI connects your agent to Airwallex's capabilities.",
       "category": "productivity",
       "license": "Apache-2.0",
@@ -117,6 +124,7 @@
     },
     {
       "name": "amazon-selling-partner",
+      "displayName": "Amazon Selling Partner",
       "description": "Connect your Amazon Seller Central account to Claude. Ask about sales, inventory, and listing performance and get recommendations grounded in your own data, then review and approve every listing, inventory or FBA action before it runs. Bundles the Amazon Selling Partner MCP server (Seller Central OAuth on first use). Currently in beta.",
       "category": "productivity",
       "license": "Apache-2.0",
@@ -164,14 +172,6 @@
       "digest_sha256": "d4301ecfe4a05c2a6a211abb1239d62fa0c90118b2f6ae0199c3e5fb78054c3c"
     },
     {
-      "name": "asana",
-      "description": "Asana project management integration. Connects Claude Code to Asana's V2 MCP server to create and manage tasks, search projects, update assignments, and track progress. Requires a one-time Asana OAuth app setup — run /asana-setup after installing.",
-      "category": "productivity",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/asana-c976f69.tar.gz",
-      "digest_sha256": "8ef8c248d399c1663362042cf2961b9adf401ccb9894e25fd0384a257e86587e"
-    },
-    {
       "name": "astronomer-data-agents",
       "description": "Data engineering for Apache Airflow and Astronomer. Author DAGs with best practices, debug pipeline failures, trace data lineage, profile tables, migrate Airflow 2 to 3, and manage local and cloud deployments.",
       "category": "development",
@@ -182,6 +182,7 @@
     {
       "name": "atlan",
       "description": "Atlan data catalog plugin for Claude Code. Search, explore, govern, and manage your data assets through natural language. Powered by the Atlan MCP server with semantic search, lineage traversal, glossary management, data quality rules, and more.",
+      "category": "database",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/atlan-17b7ae3.tar.gz",
       "digest_sha256": "d8e047c5051bc98bdc01b13027a24f2df93989391f53b62d395052564a2fbe66"
@@ -225,6 +226,14 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/aws-agents-0d6167a.tar.gz",
       "digest_sha256": "f1cc1c2c5926e9dd4bdb8ee05d6a884dcdc800554cef843893a350c9973f5ec4"
+    },
+    {
+      "name": "aws-agents-for-devsecops",
+      "description": "Investigate incidents, review code and execute UAT for release readiness, scan code for vulnerabilities, and run penetration tests with AWS DevOps Agent and AWS Security Agent.",
+      "category": "development",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/aws-agents-for-devsecops-7bde20f.tar.gz",
+      "digest_sha256": "2a15aabe6729be5968c8beb19b17098217cd7312f8ca80a0087f2e2de10ec021"
     },
     {
       "name": "aws-amplify",
@@ -276,6 +285,7 @@
     },
     {
       "name": "b12-claude-plugin",
+      "displayName": "B12",
       "description": "B12 plugin with two skills: Website Generator (create a B12 website from a brief description) and B12 Website Editor (edit a live B12 website using Claude's browser access in Claude Cowork).",
       "category": "design",
       "license": "Apache-2.0",
@@ -297,6 +307,15 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/bigquery-data-analytics-93e87e9.tar.gz",
       "digest_sha256": "2892027f5c894410544959f7e30ff515719aec6c9b6b6b74cc2a46e94052ccfe"
+    },
+    {
+      "name": "bio-research",
+      "displayName": "Bio Research",
+      "description": "Connect to preclinical research tools and databases (literature search, genomics analysis, target prioritization) to accelerate early-stage life sciences R&D",
+      "category": "learning",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/bio-research-ac1fedc.tar.gz",
+      "digest_sha256": "ae5b6eda98328e88962a14d91248c2a1970f24667e91b747a354e830db92eb16"
     },
     {
       "name": "blackrock-advisor-center-plugin",
@@ -324,7 +343,9 @@
     },
     {
       "name": "brand-voice",
+      "displayName": "Brand Voice",
       "description": "Discover your brand voice from existing documents and conversations, generate enforceable guidelines, and validate AI-generated content against your established tone and positioning.",
+      "category": "productivity",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/brand-voice-ac1fedc.tar.gz",
       "digest_sha256": "80e03a5e33c9ffaed1b912f3aacdbbe30f1c0680eb6846978ea72fa169fd0951"
@@ -332,6 +353,7 @@
     {
       "name": "brightdata-plugin",
       "description": "Web scraping, Google search, structured data extraction, and MCP server integration powered by Bright Data. Includes 7 skills: scrape any webpage as markdown (with bot detection/CAPTCHA bypass), search Google with structured JSON results, extract data from 40+ websites (Amazon, LinkedIn, Instagram, TikTok, YouTube, and more), orchestrate Bright Data's 60+ MCP tools, built-in best practices for Web Unlocker, SERP API, Web Scraper API, and Browser API, Python SDK best practices for the brightda...",
+      "category": "automation",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/brightdata-plugin-37503c1.tar.gz",
       "digest_sha256": "1c158c26639d98b4b3e404ed5172a6b4e47d9c6026b0655c2d33e4bcc6e44b85"
@@ -339,6 +361,7 @@
     {
       "name": "build-with-wordpress",
       "description": "Craft production-grade WordPress sites and applications. Everything from themes and plugins to commerce and deployment.",
+      "category": "development",
       "source": "https://github.com/Automattic/claude-code-wordpress.com/archive/052ca970df2c577d7c651e784935186ff93e6779.tar.gz"
     },
     {
@@ -435,14 +458,6 @@
       "digest_sha256": "1973ebe95901ccd64a72685834c60c3d9596a89fe764fd1bb1bfebf4481782cd"
     },
     {
-      "name": "clangd-lsp",
-      "description": "C/C++ language server (clangd) for code intelligence",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/clangd-lsp-c976f69.tar.gz",
-      "digest_sha256": "18f0c09407d38dc4fd75ce5f2f84b637baee05fe460d1f31578d7f50d129ff66"
-    },
-    {
       "name": "claude-code-setup",
       "description": "Analyze codebases and recommend tailored Claude Code automations such as hooks, skills, MCP servers, and subagents.",
       "category": "productivity",
@@ -509,6 +524,7 @@
     {
       "name": "cloudinary",
       "description": "Use Cloudinary directly in Claude. Manage assets, apply transformations, optimize media, and more through natural conversation.",
+      "category": "development",
       "source": "https://github.com/cloudinary-devs/cloudinary-plugin/archive/86be53409e3fb1c465cd5ff4d1dc937a2860f45c.tar.gz"
     },
     {
@@ -520,22 +536,6 @@
       "digest_sha256": "ebe255b79166fda284913feaa5f4afbafaf5f333a329519d3dc50b8f2a1ee586"
     },
     {
-      "name": "code-review",
-      "description": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring to filter false positives",
-      "category": "productivity",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/code-review-c976f69.tar.gz",
-      "digest_sha256": "8c18d595dbd92fb781b3c9de796a05a0923ad81a927ac54be54da24376c3959c"
-    },
-    {
-      "name": "code-simplifier",
-      "description": "Agent that simplifies and refines code for clarity, consistency, and maintainability while preserving functionality. Focuses on recently modified code.",
-      "category": "productivity",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/code-simplifier-c976f69.tar.gz",
-      "digest_sha256": "cd6d65f29f2e05ae2a19f2e0c1495900e8a5554bf7ea07a69417cc8ba5b8a639"
-    },
-    {
       "name": "coderabbit",
       "description": "Your code review partner. CodeRabbit provides external validation using a specialized AI architecture and 40+ integrated static analyzers—offering a different perspective that catches bugs, security vulnerabilities, logic errors, and edge cases. Context-aware analysis via AST parsing and codegraph relationships. Automatically incorporates CLAUDE.md and project coding guidelines into reviews. Useful after writing or modifying code, before commits, when implementing complex or security-sensitive logic, or when a second opinion would increase confidence in the changes. Returns specific findings with suggested fixes that can be applied immediately. Free to use.",
       "category": "productivity",
@@ -544,16 +544,10 @@
       "digest_sha256": "6aa8216db32b39d2bd43060e926c1c1efc55a494bb25c87804b5d29d27a8e3c8"
     },
     {
-      "name": "commit-commands",
-      "description": "Commands for git commit workflows including commit, push, and PR creation",
-      "category": "productivity",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/commit-commands-c976f69.tar.gz",
-      "digest_sha256": "e94c690b5938dbdec86e594cf169d164a2a2ba7486beb33164b5beca752f65f9"
-    },
-    {
       "name": "common-room",
+      "displayName": "Common Room",
       "description": "Turn Common Room into your GTM copilot. Research accounts and contacts, prep for calls with attendee profiles and talking points, and draft personalized outreach across email, LinkedIn, and phone.",
+      "category": "productivity",
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/common-room-ac1fedc.tar.gz",
       "digest_sha256": "472059561e609a44c8c61a0f2d8e68cfaad5897402b817f28f1eb3f998171bdd"
@@ -568,7 +562,9 @@
     },
     {
       "name": "cowork-plugin-management",
+      "displayName": "Plugin Management",
       "description": "Create, customize, and manage plugins tailored to your organization's tools and workflows. Configure MCP servers, adjust plugin behavior, and adapt templates to match how your team works.",
+      "category": "productivity",
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/cowork-plugin-management-ac1fedc.tar.gz",
       "digest_sha256": "d1bc99be7f229e2e132378b344e66805087c954f2253559ffcd06cde328bb29f"
@@ -598,12 +594,13 @@
       "digest_sha256": "579dd09df27db1e7b456ac0db4632de5ae4eae708f70f8a279f44cb0f8ca9e18"
     },
     {
-      "name": "csharp-lsp",
-      "description": "C# language server for code intelligence",
-      "category": "development",
+      "name": "customer-support",
+      "displayName": "Customer Support",
+      "description": "Triage tickets, draft responses, escalate issues, and build your knowledge base. Research customer context and turn resolved issues into self-service content.",
+      "category": "productivity",
       "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/csharp-lsp-c976f69.tar.gz",
-      "digest_sha256": "b9e9140000da21905dc947e050899e1f28736aee285abc13e02c12e9a3be4b1a"
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/customer-support-ac1fedc.tar.gz",
+      "digest_sha256": "c569184ac434aead712c27a48ab36b36e88e7a37b25f36b4aeb97042847342f9"
     },
     {
       "name": "cwc-makers",
@@ -615,6 +612,7 @@
     },
     {
       "name": "daloopa",
+      "displayName": "Daloopa",
       "description": "Financial analysis skills powered by Daloopa's institutional-grade data",
       "category": "finance",
       "license": "Apache-2.0",
@@ -648,6 +646,7 @@
     {
       "name": "data-engineering",
       "description": "Data engineering plugin - warehouse exploration, pipeline authoring, Airflow integration",
+      "category": "database",
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/data-engineering-35b9610.tar.gz",
       "digest_sha256": "4d2e812b2ee30855d765b7078a70de1715105a0dbd7d143d42169c01a4ce2487"
@@ -659,6 +658,14 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/databases-on-aws-fbefb37.tar.gz",
       "digest_sha256": "851507f94d39480a7901cf7b7bce8c6b8043e24702c2b32bcc46ee9073686680"
+    },
+    {
+      "name": "datadog",
+      "description": "Use Datadog directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation. This plugin is in preview.",
+      "category": "monitoring",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/datadog-a160311.tar.gz",
+      "digest_sha256": "2cce7a3070fc310ab284ae286f082d4fcc0cd900ced8c037b7565cfe507646e1"
     },
     {
       "name": "datahub-skills",
@@ -701,6 +708,15 @@
       "digest_sha256": "58d5772a872403f37664c8a6c0f2be537e680a18323525e4ec4bffe86da54f5c"
     },
     {
+      "name": "design",
+      "displayName": "Design",
+      "description": "Accelerate design workflows — critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff. From exploration to pixel-perfect specs.",
+      "category": "design",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/design-ac1fedc.tar.gz",
+      "digest_sha256": "1f485a75e739bddd54aea7150b80768392f1f06a5fa07fcbd03eead8e3dcf3a1"
+    },
+    {
       "name": "desktop-commander",
       "description": "MCP server for terminal commands, process management, and file operations across text, code, PDF, DOCX, Excel, images, and structured data.",
       "category": "productivity",
@@ -741,20 +757,39 @@
       "digest_sha256": "ddf2e7c71df9de90fcb85cc72a1fdf950a97ad864e3fb662515d3954642b8e9a"
     },
     {
+      "name": "dynatrace",
+      "displayName": "Dynatrace",
+      "description": "Dynatrace observability skills: DQL query patterns, application and infrastructure monitoring, log analysis, problem investigation, and incident response workflows, with the Dynatrace MCP server for live platform access.",
+      "category": "monitoring",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/dynatrace-4f9aa71.tar.gz",
+      "digest_sha256": "5b84599b2aa2d64c22eae0d2a0d89a27bcc478dd5ac73542f91e53f5d2c819eb"
+    },
+    {
+      "name": "engineering",
+      "displayName": "Engineering",
+      "description": "Streamline engineering workflows — standups, code review, architecture decisions, incident response, and technical documentation. Works with your existing tools or standalone.",
+      "category": "development",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/engineering-ac1fedc.tar.gz",
+      "digest_sha256": "2b7b07b6da1ae78cf776ea1b00d0706198cbffd128cbcb8205dd17fe4d7d427b"
+    },
+    {
+      "name": "enterprise-search",
+      "displayName": "Enterprise Search",
+      "description": "Search across all of your company's tools in one place. Find anything across email, chat, documents, and wikis without switching between apps.",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/enterprise-search-ac1fedc.tar.gz",
+      "digest_sha256": "656467a1e817d9ee860f9b2f97ec07e4a0fc80e8382082594de8f5f6dcd86f2f"
+    },
+    {
       "name": "exa",
       "description": "Exa AI web search, deep research, and content extraction. Provides MCP tools and research skills for comprehensive web search, people discovery, company research, academic papers, and more.",
       "category": "productivity",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/exa-15ffb50.tar.gz",
       "digest_sha256": "fd58bc39ea46937a0512725ba9e8cd19fd6768ed9fb751cc0792f083f225dea5"
-    },
-    {
-      "name": "explanatory-output-style",
-      "description": "Adds educational insights about implementation choices and codebase patterns (mimics the deprecated Explanatory output style)",
-      "category": "learning",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/explanatory-output-style-c976f69.tar.gz",
-      "digest_sha256": "8b9df156ee3c5a6c3421660c3b219ff0150b7cd302e80461b106f19e1d572505"
     },
     {
       "name": "expo",
@@ -775,21 +810,15 @@
     {
       "name": "fastly-agent-toolkit",
       "description": "Fastly development tools and platform skills",
+      "category": "deployment",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/fastly-agent-toolkit-6db70ea.tar.gz",
       "digest_sha256": "7b85b4f1908bcd2985577aca1d7cd374e26713c5794fcfe8ce889ada6495a95b"
     },
     {
-      "name": "feature-dev",
-      "description": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/feature-dev-c976f69.tar.gz",
-      "digest_sha256": "5b82876855f39e129d208a428b6c72b19c79cfa1b1a6148894f6628e23e6f346"
-    },
-    {
       "name": "fiftyone",
       "description": "Build high-quality datasets and computer vision models. Visualize datasets, analyze models, find duplicates, run inference, evaluate predictions, and develop custom plugins.",
+      "category": "development",
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/fiftyone-8b87bef.tar.gz",
       "digest_sha256": "8c75dc088f3dfa72c79cb3d225a3508abf3d106c8f9fc06aa8d6896a03621bb8"
@@ -799,6 +828,15 @@
       "description": "Figma design platform integration. Access design files, extract component information, read design tokens, and translate designs into code. Bridge the gap between design and development workflows.",
       "category": "design",
       "source": "https://github.com/figma/mcp-server-guide/archive/43a06ff1738935ad5c3d9b0437b5373aaf45cdc3.tar.gz"
+    },
+    {
+      "name": "finance",
+      "displayName": "Finance",
+      "description": "Streamline finance and accounting workflows, from journal entries and reconciliation to financial statements and variance analysis. Speed up audit prep, month-end close, and keeping your books clean.",
+      "category": "finance",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/finance-ac1fedc.tar.gz",
+      "digest_sha256": "a6416382f4c7b8ba36ba4b08726e55e5dca3fdc456777b495f27ab298251b9c1"
     },
     {
       "name": "firebase",
@@ -848,6 +886,7 @@
     },
     {
       "name": "gc-ai",
+      "displayName": "GC AI",
       "description": "Work in your GC AI legal knowledge base from Claude: upload documents, run review playbooks, and ask questions grounded in your own files, all as you.",
       "category": "productivity",
       "license": "MIT",
@@ -887,14 +926,6 @@
       "digest_sha256": "3148e48b64f7aae7fe7366ac10b80ac3ae92b661b104b836ede3e51e2e1afd87"
     },
     {
-      "name": "gopls-lsp",
-      "description": "Go language server for code intelligence and refactoring",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/gopls-lsp-c976f69.tar.gz",
-      "digest_sha256": "0932defc4f8149fda17f605b75c25bd8c9c87eb0cdbce92e046914b0c9ae4118"
-    },
-    {
       "name": "govtribe",
       "description": "Government contracting research and capture workflows in Claude: opportunity and pipeline briefs, bid/no-bid and competitor analysis, price-to-win and proposal prep, powered by the GovTribe connector.",
       "category": "productivity",
@@ -927,6 +958,7 @@
     },
     {
       "name": "grasp",
+      "displayName": "Grasp",
       "description": "Deal-work workflows powered by Grasp company lookup, table creation, import, buyer, transaction, table enrichment, contact, and market research tools.",
       "category": "productivity",
       "source": "https://github.com/grasp-ai/grasp-mcp-plugin/archive/41e742e87956a8921acb88f73fef06b4c3ec8d5d.tar.gz"
@@ -957,17 +989,36 @@
     },
     {
       "name": "hostinger",
+      "displayName": "Hostinger",
       "description": "Deploy, manage and monitor your Hostinger services directly from Claude Code. The plugin connects Claude to Hostinger's remote MCP server, so you can ship sites and apps, manage domains and DNS, run WordPress and operate VPS servers without leaving your coding environment. There's nothing to install on your machine: no Node.js, no npm, no local server. Key features include one-prompt deployments for static sites, Node.js apps (built on Hostinger), full WordPress site imports, and WordPress plugins and themes, plus static and PHP sites on the Agency Plan. Beyond deployments, Claude can search and register domains, edit DNS records and snapshots, check build logs, and manage mailboxes, online stores, email marketing contacts, subscriptions and orders. It can also control VPS firewalls, snapshots and monitoring. Sign in through your browser (OAuth) on first use, or set a `HOSTINGER_API_TOKEN` from hPanel. How to use: there are no commands to memorize. Describe what you want and Claude picks the right tool or deployment skill. Try \"deploy my static site to Hostinger\", \"deploy this Next.js app to example.com\", \"create an A record pointing example.com to 1.2.3.4\", or \"show VPS metrics for the last 24 hours.\"",
       "category": "deployment",
       "source": "https://github.com/hostinger/claude-plugin/archive/569880c60681a7068b3ca8ca84e2fe7ab6cfa7ff.tar.gz"
     },
     {
       "name": "hubspot-sales",
+      "displayName": "HubSpot Sales",
       "description": "Run your HubSpot sales workflow directly from Claude. Adds skills that cover the full sales day: import contacts and deals into HubSpot, get a prioritised morning brief, prep for any call with full CRM context, draft personalised follow-ups grounded in deal history, log calls and update records by describing what happened, and review your pipeline to surface stalling deals. Everything writes back to HubSpot.",
       "category": "productivity",
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/hubspot-sales-a0c5960.tar.gz",
       "digest_sha256": "1bd3ca97ab0a6f10ce503fef51b648471cedd06c1328100ff074ca50bf7413ff"
+    },
+    {
+      "name": "huggingface-skills",
+      "description": "Build, train, evaluate, and use open source AI models, datasets, and spaces.",
+      "category": "development",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/huggingface-skills-c3ff942.tar.gz",
+      "digest_sha256": "599601d83f026902092711cfd6701bd112856c0cc6805e04e11ea8fbb35a3309"
+    },
+    {
+      "name": "human-resources",
+      "displayName": "Human Resources",
+      "description": "Streamline people operations — recruiting, onboarding, performance reviews, compensation analysis, and policy guidance. Maintain compliance and keep your team running smoothly.",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/human-resources-ac1fedc.tar.gz",
+      "digest_sha256": "2baa1187d4884724ac0a59347f21442440dd5a6d17590b29c7ed6d71991269af"
     },
     {
       "name": "hunter",
@@ -1002,6 +1053,14 @@
       "digest_sha256": "bb516e807b1069df82c8d943a9d4be619ba56a9ad3c3e939092d2259df1b613f"
     },
     {
+      "name": "informatica-for-claude-platform",
+      "description": "Governed catalog discovery for Informatica Intelligent Data Management Cloud (CDGC): find tables, columns, files, glossary terms and policies across the enterprise catalog, check ownership, certification, sensitivity and applicable policy, and get safe-usage guidance grounded in catalog metadata before querying any data. Requires an Informatica IDMC tenant and the Informatica Catalog Discovery connector.",
+      "category": "database",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/informatica-for-claude-platform-554d02e.tar.gz",
+      "digest_sha256": "b2445873c1101027cd147295a836d2e1400e74a3142d51a9bd66a1dbcfa42a3c"
+    },
+    {
       "name": "intercom",
       "description": "Intercom integration for Claude Code. Search conversations, analyze customer support patterns, look up contacts and companies, and install the Intercom Messenger. Connect your Intercom workspace to get real-time insights from customer data.",
       "category": "productivity",
@@ -1018,12 +1077,12 @@
       "digest_sha256": "f4b5eaebdd0dceeedf422189a8117353b5c58745bb1bbc70e36e8471cd9cbb3b"
     },
     {
-      "name": "jdtls-lsp",
-      "description": "Java language server (Eclipse JDT.LS) for code intelligence",
-      "category": "development",
+      "name": "jfrog",
+      "description": "Use the JFrog Platform from Claude Code: Artifactory repos and artifacts, security findings and exposures, Catalog package safety and downloads, workflows across the SDLC, and platform administration.",
+      "category": "security",
       "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/jdtls-lsp-c976f69.tar.gz",
-      "digest_sha256": "e02dd3854d7380dea97e3262e3f3acf7644f9681bdee7b614e95e35286942aaa"
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/jfrog-9b1f8f6.tar.gz",
+      "digest_sha256": "54c93fbb6290543cddb708bf571cb1d5384ddaaaeb1afba02fb47c19a8a5caf5"
     },
     {
       "name": "knowledge-catalog",
@@ -1034,28 +1093,12 @@
       "digest_sha256": "0c58ecbffcf7dc73a705104f3dcbd349ec20666849e17a0c73972a3d49c06069"
     },
     {
-      "name": "kotlin-lsp",
-      "description": "Kotlin language server for code intelligence",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/kotlin-lsp-c976f69.tar.gz",
-      "digest_sha256": "5967e438aa204b8ac954f5c48b6196155d16dc6926f38b532dce830bcbdca26c"
-    },
-    {
       "name": "langfuse",
       "description": "Skills for working with Langfuse, the open-source LLM engineering platform for tracing, prompt management, and evaluation.",
       "category": "monitoring",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/langfuse-b86532b.tar.gz",
       "digest_sha256": "491715b934cfb71543197ba22953222b5c46bc83a52a5ae770c8c2e73753f008"
-    },
-    {
-      "name": "langfuse-observability",
-      "description": "Langfuse observability plugin for Claude Code — captures and exports traces, spans, and session telemetry from Claude Code to Langfuse for LLM monitoring, debugging, and evaluation",
-      "category": "monitoring",
-      "license": "MIT",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/langfuse-observability-b521100.tar.gz",
-      "digest_sha256": "8f42ce5229e283185bbd1dbab9b03486c27d68f618f0641f0775455e4b740096"
     },
     {
       "name": "laravel-boost",
@@ -1074,12 +1117,13 @@
       "digest_sha256": "709a12f839f2bf4d3caae4cdb3441334427a7ce1d7dbc5ec791774c9a9715657"
     },
     {
-      "name": "learning-output-style",
-      "description": "Interactive learning mode that requests meaningful code contributions at decision points (mimics the unshipped Learning output style)",
-      "category": "learning",
+      "name": "legal",
+      "displayName": "Legal",
+      "description": "Speed up contract review, NDA triage, and compliance workflows for in-house legal teams. Draft legal briefs, organize precedent research, and manage institutional knowledge.",
+      "category": "productivity",
       "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/learning-output-style-c976f69.tar.gz",
-      "digest_sha256": "7f11d64d511afe612120a862a5dae3e8edce1fd9b946a9d4a4f63a7cc91ba2d2"
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/legal-ac1fedc.tar.gz",
+      "digest_sha256": "2b2b3480301c2c7012787e24acc7947850f5d04ffbe2251220bc128c8920077a"
     },
     {
       "name": "linear",
@@ -1098,6 +1142,14 @@
       "digest_sha256": "9ba607b9afe59420e8c3834b7a230e2c8d8076cd2aa0c2b3fc18bf08dc3db64c"
     },
     {
+      "name": "logfire",
+      "description": "Add Logfire observability to Python applications with auto-instrumentation for FastAPI, httpx, asyncpg, SQLAlchemy, and more",
+      "category": "monitoring",
+      "license": "MIT",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/logfire-238d971.tar.gz",
+      "digest_sha256": "4a8372f1fa3e7e52640b9bc50a3af86a96a738731bf7b071ee5ca1625ac95626"
+    },
+    {
       "name": "looker",
       "description": "Connect to Looker and interact with your data using LookML.",
       "category": "database",
@@ -1107,17 +1159,10 @@
     },
     {
       "name": "lseg",
+      "displayName": "LSEG",
       "description": "Price bonds, analyze yield curves, evaluate FX carry trades, value options, and build macro dashboards using LSEG financial data and analytics.",
       "category": "finance",
       "source": "https://github.com/LSEG-API-Samples/lseg-claude-plugin/archive/44422c8ad8366d27d872363981b459912b0db2f4.tar.gz"
-    },
-    {
-      "name": "lua-lsp",
-      "description": "Lua language server for code intelligence",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/lua-lsp-c976f69.tar.gz",
-      "digest_sha256": "409d1b6a716c126cf48b50ceb139dc8f2dfb03a9b3e80a2d282debe821b5deb1"
     },
     {
       "name": "lumen",
@@ -1141,6 +1186,15 @@
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/mapbox-f71cd72.tar.gz",
       "digest_sha256": "c898c38f75319bc9d254f057ad6d91a98a3268dafe3330d280ccce345aa61f92"
+    },
+    {
+      "name": "marketing",
+      "displayName": "Marketing",
+      "description": "Create content, plan campaigns, and analyze performance across marketing channels. Maintain brand voice consistency, track competitors, and report on what's working.",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/marketing-ac1fedc.tar.gz",
+      "digest_sha256": "3f2a0eb3faf6cd6877e4fe71f81e4d114ab04c8642b4ae0ab7444bddc1ca2bc6"
     },
     {
       "name": "math-olympiad",
@@ -1181,14 +1235,6 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/mcp-server-dev-c976f69.tar.gz",
       "digest_sha256": "f2be42a12d58d3c2455a560b757724a5fb226b984845fa42fcc917dd8b6ea05d"
-    },
-    {
-      "name": "mcp-tunnels",
-      "description": "Connect Claude to a private MCP server through an Anthropic MCP tunnel. The /create-docker-mcp-tunnel command drives the Docker Compose quickstart end to end: certificates, proxy config, cloudflared, and a verifiable sample server.",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/mcp-tunnels-c976f69.tar.gz",
-      "digest_sha256": "950768d09346ccbf63b66472158410d53aa88fe6ad05c96e18a9ccf9a4a92e0a"
     },
     {
       "name": "mercadopago",
@@ -1252,6 +1298,7 @@
     },
     {
       "name": "monday-com",
+      "displayName": "monday.com",
       "description": "The official monday.com plugin for Claude Cowork. Manage boards, items, docs, and forms across work management, CRM, dev, service, and campaigns. Full read and write access via OAuth.",
       "category": "productivity",
       "license": "MIT",
@@ -1300,6 +1347,7 @@
     },
     {
       "name": "newrelic",
+      "displayName": "New Relic",
       "description": "New Relic observability intelligence for Claude Code. Investigate APM performance, analyze cloud costs, debug Kubernetes, write NRQL queries, and respond to alerts — all from your terminal using New Relic telemetry data.",
       "category": "monitoring",
       "source": "https://github.com/newrelic/claude-code-plugin/archive/f8e5f8b62139072a22153ec92de1c0cc1af2f56a.tar.gz"
@@ -1307,6 +1355,7 @@
     {
       "name": "nightvision",
       "description": "Skills for working with NightVision, a DAST and API Discovery platform that finds exploitable vulnerabilities in web applications and REST APIs",
+      "category": "security",
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/nightvision-957db6b.tar.gz",
       "digest_sha256": "a9b708e076a2dc5dbff784000e399f1256f45c490c1830bfbb6208461ada46c0"
@@ -1314,6 +1363,7 @@
     {
       "name": "nimble",
       "description": "Nimble web data toolkit — search, extract, map, crawl the web and work with structured data agents",
+      "category": "automation",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/nimble-fdb077c.tar.gz",
       "digest_sha256": "b27f5b91b8d5dbadc9437f626e558a05af6415d99fa00e24ef115a38d7bfed00"
@@ -1331,6 +1381,15 @@
       "description": "Notion workspace integration. Search pages, create and update documents, manage databases, and access your team's knowledge base directly from Claude Code for seamless documentation workflows.",
       "category": "productivity",
       "source": "https://github.com/makenotion/claude-code-notion-plugin/archive/9847f2aa1a15f25df35ed1fb7b4557dbb60cd651.tar.gz"
+    },
+    {
+      "name": "operations",
+      "displayName": "Operations",
+      "description": "Optimize business operations — vendor management, process documentation, change management, capacity planning, and compliance tracking. Keep your organization running efficiently.",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/operations-ac1fedc.tar.gz",
+      "digest_sha256": "8f509409562a5a334710d9a393d75ac4df966b74cd9fa24cb488172347d5ce6c"
     },
     {
       "name": "oracle-ai-data-platform-workbench-databricks-migrator",
@@ -1390,7 +1449,9 @@
     },
     {
       "name": "pdf-viewer",
+      "displayName": "PDF Viewer",
       "description": "View, annotate, and sign PDFs in a live interactive viewer. Mark up contracts, fill forms with visual feedback, stamp approvals, and place signatures — then download the annotated copy.",
+      "category": "productivity",
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/pdf-viewer-ac1fedc.tar.gz",
       "digest_sha256": "450fc1fe2480aa17c50527b2152f52158e4431a742a9ad53ed158ebf4780a447"
@@ -1418,14 +1479,6 @@
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/pendo-orchestrate-a0f8526.tar.gz",
       "digest_sha256": "78bfd305ef24f48981b43599e10665c24165c6ec35ebe49ef1dc714574177e97"
-    },
-    {
-      "name": "php-lsp",
-      "description": "PHP language server (Intelephense) for code intelligence",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/php-lsp-c976f69.tar.gz",
-      "digest_sha256": "628b5fa3a65d68491707a335537689aab9e53784581d94a7f11d06c9f3d2f781"
     },
     {
       "name": "pigment",
@@ -1484,6 +1537,7 @@
     {
       "name": "postiz",
       "description": "Social media automation CLI for scheduling posts, managing integrations, uploading media, and tracking analytics across 28+ platforms including X, LinkedIn, Reddit, YouTube, TikTok, Instagram, and more",
+      "category": "productivity",
       "source": "https://github.com/gitroomhq/postiz-agent/archive/86e02524377cc60a6cd6ef67fd10a3caeade8d2c.tar.gz"
     },
     {
@@ -1493,14 +1547,6 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/postman-d1f1cb9.tar.gz",
       "digest_sha256": "e59c57ffc3d4d2341aeae306230a1c17499c75395eca8d1573fe3a272157e68b"
-    },
-    {
-      "name": "pr-review-toolkit",
-      "description": "Comprehensive PR review agents specializing in comments, tests, error handling, type design, code quality, and code simplification",
-      "category": "productivity",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/pr-review-toolkit-c976f69.tar.gz",
-      "digest_sha256": "8578ce2e940e6bc4e6ddd62cc9a9af7e323dc44acc68383bdc1c5fcc988c1260"
     },
     {
       "name": "preset-cli-skills",
@@ -1513,14 +1559,35 @@
     {
       "name": "prisma",
       "description": "Prisma MCP integration for Postgres database management, schema migrations, SQL queries, and connection string management. Provision Prisma Postgres databases, run migrations, and interact with your data directly.",
+      "category": "database",
       "source": "https://github.com/prisma/claude-plugin/archive/82edd74d81892bcccf7294cbbf76752d76391da5.tar.gz"
     },
     {
+      "name": "product-management",
+      "displayName": "Product Management",
+      "description": "Write feature specs, plan roadmaps, and synthesize user research faster. Keep stakeholders updated and stay ahead of the competitive landscape.",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/product-management-ac1fedc.tar.gz",
+      "digest_sha256": "66e02d16ce8727cf8d01937a207f4f7b7722a02cea33c0ebc668fb0b67926c19"
+    },
+    {
       "name": "product-tracking-skills",
+      "displayName": "Product Tracking",
       "description": "AI agent skills that make SaaS products data-ready for product analytics — from codebase scan to tracking plan to working instrumentation code.",
+      "category": "monitoring",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/product-tracking-skills-6846aa3.tar.gz",
       "digest_sha256": "c6bf7512565b21e73600b341eaceae4a8edb392fbe48428e9fcda21cec5513a2"
+    },
+    {
+      "name": "productivity",
+      "displayName": "Productivity",
+      "description": "Manage tasks, plan your day, and build up memory of important context about your work. Syncs with your calendar, email, and chat to keep everything organized and on track.",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/productivity-ac1fedc.tar.gz",
+      "digest_sha256": "845f7e510035ab308552cd398b7418711ec3cad8898ee97f2eea16082a881924"
     },
     {
       "name": "project-artifact",
@@ -1539,14 +1606,6 @@
       "digest_sha256": "10440854c3489d477ae959415082ab003e376b23e875f0355a95769b8b251d6c"
     },
     {
-      "name": "pyright-lsp",
-      "description": "Python language server (Pyright) for type checking and code intelligence",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/pyright-lsp-c976f69.tar.gz",
-      "digest_sha256": "08e992bc273efa285d41f9613facef90f1c7e997cb44ead7710feed4a063a96d"
-    },
-    {
       "name": "qdrant-skills",
       "description": "Agent skills for Qdrant vector search covering scaling, performance optimization, search quality, monitoring, deployment, model migration, version upgrades, and SDK usage across Python, TypeScript, Rust, Go, .NET, and Java.",
       "category": "database",
@@ -1556,6 +1615,7 @@
     },
     {
       "name": "qodo",
+      "displayName": "Qodo",
       "description": "Bring Qodo's codebase intelligence, coding standards, and code review into your coding agent.",
       "category": "development",
       "license": "MIT",
@@ -1564,6 +1624,7 @@
     },
     {
       "name": "qodo-standards",
+      "displayName": "Qodo Standards",
       "description": "Optional Qodo rules discovery and standards administration workflows.",
       "category": "development",
       "license": "MIT",
@@ -1594,14 +1655,6 @@
       "digest_sha256": "55e0d0e32f4ff132124e8edae17e07ad4b34eec13d2936f5f55ac06f0b6bdefe"
     },
     {
-      "name": "ralph-loop",
-      "description": "Interactive self-referential AI loops for iterative development, implementing the Ralph Wiggum technique. Claude works on the same task repeatedly, seeing its previous work, until completion.",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/ralph-loop-c976f69.tar.gz",
-      "digest_sha256": "761692e45106c5313f9a2b7554164ebe6ddafc346f2d997048f99bfc738bbe59"
-    },
-    {
       "name": "rc",
       "description": "Configure RevenueCat projects, apps, products, entitlements, and offerings directly from Claude Code. Manage your in-app purchase backend without leaving your development workflow.",
       "category": "development",
@@ -1628,6 +1681,7 @@
     {
       "name": "remember",
       "description": "Continuous memory for Claude Code. Extracts, summarizes, and compresses conversations into tiered daily logs. Claude remembers what you did yesterday.",
+      "category": "productivity",
       "license": "MIT",
       "source": "https://github.com/Digital-Process-Tools/claude-remember/archive/ccd45061ee4b0dcf0a8245ca1d344ab61d4e110b.tar.gz"
     },
@@ -1672,28 +1726,13 @@
       "digest_sha256": "c5b05cc18c0a625de312ff84032d650be9703c95d272058f7bf392ebf8a4d841"
     },
     {
-      "name": "ruby-lsp",
-      "description": "Ruby language server for code intelligence and analysis",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/ruby-lsp-c976f69.tar.gz",
-      "digest_sha256": "5f9bf4c90503bf4fbc27d744dcbf9584c4034d2ef4d0b724058bff6ead1e2435"
-    },
-    {
       "name": "runway-api",
+      "displayName": "Runway Dev",
       "description": "Get guidance for integrating video, image and audio generation with the Runway API and official SDKs. Connect to your Runway Dev account to inspect available models and task errors, manage Model Routers and existing real-time avatars, and inspect recorded routing decisions.",
       "category": "design",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/runway-api-6e98d3f.tar.gz",
       "digest_sha256": "8648dee10092beb3ade0d62f96b4337c9bb11a60031f8db954dc9c8ded11ca0b"
-    },
-    {
-      "name": "rust-analyzer-lsp",
-      "description": "Rust language server for code intelligence and analysis",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/rust-analyzer-lsp-c976f69.tar.gz",
-      "digest_sha256": "74814146554c06e49a83374e8db44da6e36ac058bf751fa72dd3edd0743059a0"
     },
     {
       "name": "sagemaker-ai",
@@ -1702,6 +1741,15 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/sagemaker-ai-097fe8a.tar.gz",
       "digest_sha256": "032576a434d970d9f6c975ff0433c4beccfadf92fdf18e2ba44000861d9bd901"
+    },
+    {
+      "name": "sales",
+      "displayName": "Sales",
+      "description": "Prep calls, summarize and follow up, research accounts, review deals and pipeline, and write the forecast, using the CRM, email, calendar and chat tools your team already uses, or uploaded files. Updates records, drafts or sends email, posts to chat and books meetings when you ask.",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/sales-ac1fedc.tar.gz",
+      "digest_sha256": "dd1da19b4769195ce2e90ae5bf4600e991d0c7188c07084641607b76e48d054d"
     },
     {
       "name": "sanity",
@@ -1713,6 +1761,7 @@
     },
     {
       "name": "sanity-plugin",
+      "displayName": "Sanity",
       "description": "Sanity content platform integration with MCP server, agent skills, and slash commands. Query and author content, build and optimize GROQ queries, design schemas, and set up Visual Editing.",
       "category": "development",
       "license": "MIT",
@@ -1751,18 +1800,20 @@
     },
     {
       "name": "searchfit-seo",
+      "displayName": "SearchFit SEO",
       "description": "Free AI-powered SEO toolkit — audit websites, plan content strategy, optimize pages, generate schema markup, cluster keywords, and track AI visibility. Works with any website or codebase.",
+      "category": "productivity",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/searchfit-seo-c324a2e.tar.gz",
       "digest_sha256": "82fd2f50269d6eb52a562e59d4a0316a22a4f01541524f82d0e2d64279ee37c0"
     },
     {
-      "name": "security-guidance",
-      "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25+ other vulnerability classes.",
-      "category": "security",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/security-guidance-c976f69.tar.gz",
-      "digest_sha256": "d4d97589c0622decf4096db32753df9c8d05a15f940801c9f53505465f9bc294"
+      "name": "sentry",
+      "description": "Sentry error monitoring integration. Access error reports, analyze stack traces, search issues by fingerprint, and debug production errors directly from your development environment.",
+      "category": "monitoring",
+      "license": "MIT",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/sentry-73e5354.tar.gz",
+      "digest_sha256": "8dd88ab7ff815848833c994f162cbdef851ae9c2dd7049fdaa5983c1b2c10776"
     },
     {
       "name": "serena",
@@ -1813,6 +1864,7 @@
     },
     {
       "name": "signoz",
+      "displayName": "SigNoz",
       "description": "Official SigNoz plugin for MCP setup, docs, queries, dashboards, and alerts",
       "category": "monitoring",
       "license": "MIT",
@@ -1837,7 +1889,9 @@
     },
     {
       "name": "slack-by-salesforce",
+      "displayName": "Slack",
       "description": "Slack integration for searching messages, sending communications, managing canvases, and more",
+      "category": "productivity",
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/slack-by-salesforce-ac1fedc.tar.gz",
       "digest_sha256": "34a00cb83c840ac4e3b071ac6613eae4f1d33e3fa57fe69d18690baacc34e695"
@@ -1863,7 +1917,14 @@
       "source": "https://github.com/sonatype/sonatype-guide-claude-plugin/archive/1dae73980f591d3196f5532ac72186513563d028.tar.gz"
     },
     {
+      "name": "sourcegraph",
+      "description": "Code search and understanding across codebases. Search, read, and trace references across repositories; analyze refactor impact; investigate incidents via commit and diff search; run targeted security sweeps.",
+      "category": "development",
+      "source": "https://github.com/sourcegraph-community/sourcegraph-claudecode-plugin/archive/674a05e2e28677fc3fdce7491063459455ded573.tar.gz"
+    },
+    {
       "name": "sp-global",
+      "displayName": "S&P Global",
       "description": "S&P Global - Financial data and analytics skills including company tearsheets, earnings previews, and transaction summaries",
       "category": "finance",
       "license": "Apache-2.0",
@@ -1935,14 +1996,6 @@
       "digest_sha256": "ad3812be6006fbc098ae9956298b97e8eb50186429554d5f8f8c1509b7d606d6"
     },
     {
-      "name": "swift-lsp",
-      "description": "Swift language server (SourceKit-LSP) for code intelligence",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/swift-lsp-c976f69.tar.gz",
-      "digest_sha256": "f58a1c1deac90ddee85ce4e6928409111422fd5deeccb03f9c4c6dc2a898cc54"
-    },
-    {
       "name": "synthflow",
       "description": "Connects Claude Code to the Synthflow AI voice-agent platform through its hosted MCP server, with skills for reviewing calls and auditing agent prompts, plus a docs-search connector.",
       "category": "automation",
@@ -1975,15 +2028,8 @@
       "digest_sha256": "53484e3817262548c7c1bfe3cf3f130584c991794e268b2e7e3f2233277235ea"
     },
     {
-      "name": "theme-examples",
-      "description": "An example plugin to read, copy and change: thirty-eight animated backdrops behind the chat in the Claude desktop app, with frosted-glass panels, one per project or per session. Needs a version of Claude Desktop that draws a plugin's backdrop.",
-      "category": "design",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/theme-examples-c976f69.tar.gz",
-      "digest_sha256": "acdc8b3c0e9fb5cd466e4b90632bab74b7265a7c9f861385569cb3862fd5f58e"
-    },
-    {
       "name": "tinyfish",
+      "displayName": "TinyFish",
       "description": "The complete web toolkit for your agent. Search the web and get answers in milliseconds. Fetch any URL and get clean markdown content back. Send a browser agent to navigate sites, fill forms, and extract structured data. Spin up a headless browser for full programmatic control when you need it.",
       "category": "automation",
       "license": "MIT",
@@ -2005,14 +2051,6 @@
       "license": "MIT",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/twilio-developer-kit-803790a.tar.gz",
       "digest_sha256": "03088b4ebe715ee9a2368c3f5469b10d59fcc01da12822d1315d90e171a78dd9"
-    },
-    {
-      "name": "typescript-lsp",
-      "description": "TypeScript/JavaScript language server for enhanced code intelligence",
-      "category": "development",
-      "license": "Apache-2.0",
-      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/typescript-lsp-c976f69.tar.gz",
-      "digest_sha256": "e83382897661841ab5b335f14fed1bd9f9ef1360eabc97651b1addcb57ab8f49"
     },
     {
       "name": "ui-theme-designer",
@@ -2048,6 +2086,7 @@
     },
     {
       "name": "unity",
+      "displayName": "Unity",
       "description": "Unity's official plugin for Claude Code, with curated skills for game development, monetization, and performance optimization.",
       "category": "development",
       "source": "https://github.com/Unity-Technologies/unity-agent-plugin/archive/81b6079e465246dbca42987469e80b71c2cca9d2.tar.gz"
@@ -2062,6 +2101,7 @@
     },
     {
       "name": "unstructured-foundation",
+      "displayName": "Unstructured Foundation",
       "description": "Connect sources and search processed documents with Unstructured Foundation. Provides MCP access to source setup, processing status, document search, and document retrieval.",
       "category": "productivity",
       "license": "Apache-2.0",
@@ -2132,6 +2172,7 @@
     },
     {
       "name": "wingspan",
+      "displayName": "Wingspan",
       "description": "Ask Claude about the contractors you pay through Wingspan, what you owe them, and what is holding up a payment, then onboard contractors and log payments as drafts, with a preview before anything is written. Requires a Wingspan account; bundles the Wingspan MCP server (OAuth on first use).",
       "category": "productivity",
       "license": "MIT",

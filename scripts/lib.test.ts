@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from 'node
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { expect, test } from 'bun:test';
-import { detectLicense, origin, pack } from './lib';
+import { delivers, detectLicense, origin, pack } from './lib';
 
 const sha = 'a'.repeat(40);
 const upstream = { repository: 'anthropics/official', commit: sha };
@@ -86,4 +86,10 @@ test('refuses links that leave the folder and oversized packages', () => {
     writeFileSync(join(plugin, 'big'), Buffer.alloc(5 * 1024 * 1024 + 1));
     expect(() => pack(plugin, {})).toThrow('larger than 5 MB');
   });
+});
+
+test('keeps only plugins that give WaveOS a skill or a server', () => {
+  expect(delivers({ manifest: { skills: [{}], mcp_servers: [] } })).toBe(true);
+  expect(delivers({ manifest: { skills: [], mcp_servers: [{}] } })).toBe(true);
+  expect(delivers({ manifest: { skills: [], mcp_servers: [] } })).toBe(false);
 });

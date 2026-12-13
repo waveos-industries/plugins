@@ -40,6 +40,10 @@ export function origin(
   return { repository: `${match[1]}/${match[2]}`, ...pin, path };
 }
 
+export function delivers(preview: { manifest: { skills: unknown[]; mcp_servers: unknown[] } }) {
+  return preview.manifest.skills.length > 0 || preview.manifest.mcp_servers.length > 0;
+}
+
 export function detectLicense(text: string): string | undefined {
   const words = text.toLowerCase().replace(/\s+/g, ' ');
   if (/commons clause|business source license|non-?commercial/.test(words)) return;

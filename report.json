@@ -1,14 +1,14 @@
 {
-  "listed": 284,
-  "copied": 254,
+  "listed": 281,
+  "copied": 250,
   "excluded": [
     {
-      "name": "activecampaign",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "agent-sdk-dev",
+      "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "aws-agents-for-devsecops",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "asana",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "aws-core",
@@ -27,10 +27,6 @@
       "reason": "no free license; needs subfolder support"
     },
     {
-      "name": "bio-research",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
-    },
-    {
       "name": "browser-use",
       "reason": "no free license; needs subfolder support"
     },
@@ -45,6 +41,10 @@
     {
       "name": "carta-investors",
       "reason": "over 5 MB; needs subfolder support"
+    },
+    {
+      "name": "clangd-lsp",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "claude-for-financial-advisors",
@@ -63,84 +63,80 @@
       "reason": "over 5 MB; needs subfolder support"
     },
     {
+      "name": "code-review",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
+      "name": "code-simplifier",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
       "name": "codspeed",
       "reason": "refused by WaveOS: wave: Extension archive entry codspeed-59cfc90540bb3717d8acf4ad03f7b5531c8e1a3d/CLAUDE.md has unsupported type Symlink; links and special files are not allowed"
     },
     {
-      "name": "context7",
-      "reason": "refused by WaveOS: wave: Endpoint credentials, query strings and fragments are prohibited; use the configured credential environment variable"
+      "name": "commit-commands",
+      "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "customer-support",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "context7",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
+      "name": "csharp-lsp",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "databricks",
       "reason": "no free license; needs subfolder support"
     },
     {
-      "name": "datadog",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
-    },
-    {
       "name": "deepeval",
       "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
-    },
-    {
-      "name": "design",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
     },
     {
       "name": "duende-skills",
       "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
     },
     {
-      "name": "dynatrace",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "explanatory-output-style",
+      "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "engineering",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "feature-dev",
+      "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "enterprise-search",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
-    },
-    {
-      "name": "finance",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "gopls-lsp",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "greptile",
       "reason": "over 5 MB; needs subfolder support"
     },
     {
-      "name": "huggingface-skills",
-      "reason": "refused by WaveOS: wave: Endpoint credentials, query strings and fragments are prohibited; use the configured credential environment variable"
-    },
-    {
-      "name": "human-resources",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
-    },
-    {
       "name": "hyperframes",
       "reason": "refused by WaveOS: wave: Extension archive exceeds size limit"
     },
     {
-      "name": "informatica-for-claude-platform",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "jdtls-lsp",
+      "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "jfrog",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "kotlin-lsp",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
+      "name": "langfuse-observability",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "learn-with-coursera",
       "reason": "no free license; needs subfolder support"
     },
     {
-      "name": "legal",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "learning-output-style",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "legalzoom",
@@ -155,24 +151,24 @@
       "reason": "no free license; needs subfolder support"
     },
     {
-      "name": "logfire",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
-    },
-    {
       "name": "logrocket",
       "reason": "no free license; needs subfolder support"
     },
     {
       "name": "lovable",
-      "reason": "refused by WaveOS: wave: Endpoint credentials, query strings and fragments are prohibited; use the configured credential environment variable"
+      "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "marketing",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "lua-lsp",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "maven-bio",
       "reason": "no free license; needs subfolder support"
+    },
+    {
+      "name": "mcp-tunnels",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "netsuite-ai-companion",
@@ -191,24 +187,32 @@
       "reason": "no free license; needs subfolder support"
     },
     {
-      "name": "operations",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "php-lsp",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "posthog",
       "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
     },
     {
-      "name": "product-management",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "pr-review-toolkit",
+      "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "productivity",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "pyright-lsp",
+      "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "sales",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
+      "name": "ralph-loop",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
+      "name": "ruby-lsp",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
+      "name": "rust-analyzer-lsp",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "salesforce-development",
@@ -216,19 +220,19 @@
     },
     {
       "name": "sap-mdk-server",
-      "reason": "refused by WaveOS: wave: Extension archive exceeds size limit"
+      "reason": "refused by WaveOS: wave: Failed reading extension archive: error decoding response body"
     },
     {
       "name": "scandit-sdk",
       "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
     },
     {
-      "name": "semgrep",
-      "reason": "no free license; needs subfolder support"
+      "name": "security-guidance",
+      "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "sentry",
-      "reason": "refused by WaveOS: wave: Endpoint credentials, query strings and fragments are prohibited; use the configured credential environment variable"
+      "name": "semgrep",
+      "reason": "no free license; needs subfolder support"
     },
     {
       "name": "sentry-cli",
@@ -243,10 +247,6 @@
       "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
     },
     {
-      "name": "sourcegraph",
-      "reason": "refused by WaveOS: wave: Invalid API endpoint URL"
-    },
-    {
       "name": "sumup",
       "reason": "download failed"
     },
@@ -255,8 +255,20 @@
       "reason": "refused by WaveOS: wave: Extension archive entry supabase-plugin-2c6d02d4565babe784103ee4d446a93ae9b24151/CLAUDE.md has unsupported type Symlink; links and special files are not a"
     },
     {
+      "name": "swift-lsp",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
       "name": "teamcity-cli",
       "reason": "refused by WaveOS: wave: Extension archive entry teamcity-cli-ac6c1fd83300b2e42df48fcfff365ba03f73bb92/CLAUDE.md has unsupported type Symlink; links and special files are not allo"
+    },
+    {
+      "name": "theme-examples",
+      "reason": "delivers nothing on WaveOS"
+    },
+    {
+      "name": "typescript-lsp",
+      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "wix",
@@ -268,7 +280,7 @@
     },
     {
       "name": "zscaler",
-      "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
+      "reason": "refused by WaveOS: wave: Failed reading extension archive: error decoding response body"
     }
   ]
 }
