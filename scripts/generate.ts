@@ -13,9 +13,16 @@ import {
 import { tmpdir } from "node:os";
 import { join, resolve, sep } from "node:path";
 import { applyIcons } from "./icons";
-import { type Source, TooLarge, delivers, detectLicense, origin, pack, published, transient } from "./lib";
+import { type Source, TooLarge, category, codexDetails, delivers, detectLicense, origin, pack, published, transient } from "./lib";
 
-const upstreams = ["anthropics/claude-plugins-official", "anthropics/knowledge-work-plugins"];
+const claudeMarketplace = ".claude-plugin/marketplace.json";
+const codexUpstream = "openai/plugins";
+const sources = [
+  { repository: "anthropics/claude-plugins-official", marketplace: claudeMarketplace },
+  { repository: "anthropics/knowledge-work-plugins", marketplace: claudeMarketplace },
+  { repository: codexUpstream, marketplace: ".agents/plugins/marketplace.json" },
+];
+const upstreams = sources.map(({ repository }) => repository);
 const root = resolve(import.meta.dir, "..");
 const cache = join(root, ".cache");
 const wave = process.env.WAVE_BIN ?? resolve(root, "../waveos/target/debug/wave");
@@ -126,11 +133,15 @@ async function candidate(
   if (real !== repository && !real.startsWith(repository + sep)) throw new Error("link leaves the plugin folder");
   const text = read(real, licenseNames, repository) ?? read(repository, licenseNames, repository);
   const license = text ? detectLicense(text) : undefined;
+  const codex =
+    upstream.repository === codexUpstream
+      ? codexDetails(read(join(real, ".codex-plugin"), ["plugin.json"], repository))
+      : {};
   const details = {
     name: plugin.name,
-    displayName: plugin.displayName,
-    description: plugin.description,
-    category: plugin.category ?? categories[plugin.name],
+    displayName: plugin.displayName ?? codex.displayName,
+    description: plugin.description ?? codex.description,
+    category: category(plugin.category) ?? categories[plugin.name],
     license,
     icon: undefined as string | undefined,
   };
@@ -189,14 +200,16 @@ async function main(): Promise<void> {
       if ((await run(command, project)).code !== 0) throw new Error(`Failed: ${command.join(" ")}`);
     const queue: [Plugin, { repository: string; commit: string }][] = [];
     const seen = new Set<string>();
-    for (const repository of upstreams) {
+    for (const { repository, marketplace: location } of sources) {
       const commit = previous.upstream[repository] ?? (await resolveCommit(repository, "HEAD"));
       lock.upstream[repository] = commit;
       const directory = realpathSync(await tree(repository, commit));
-      const marketplace = JSON.parse(readFileSync(join(directory, ".claude-plugin/marketplace.json"), "utf8"));
+      const marketplace = JSON.parse(readFileSync(join(directory, location), "utf8"));
       const notices = join(root, "upstream", repository.split("/")[1]);
-      mkdirSync(notices, { recursive: true });
-      writeFileSync(join(notices, "LICENSE"), readFileSync(join(directory, "LICENSE")));
+      if (existsSync(join(directory, "LICENSE"))) {
+        mkdirSync(notices, { recursive: true });
+        writeFileSync(join(notices, "LICENSE"), readFileSync(join(directory, "LICENSE")));
+      }
       for (const plugin of marketplace.plugins as Plugin[]) {
         if (seen.has(plugin.name)) continue;
         seen.add(plugin.name);

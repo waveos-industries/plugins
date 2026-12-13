@@ -29,6 +29,10 @@ export function origin(
     const path = folder(source);
     return path === undefined ? undefined : { ...upstream, path };
   }
+  if (source.source === 'local') {
+    const path = folder(source.path ?? '');
+    return path === undefined ? undefined : { ...upstream, path };
+  }
   if (!['url', 'github', 'git-subdir'].includes(source.source)) return;
   const match = (source.url ?? source.repo ?? '').match(
     /^(?:https:\/\/github\.com\/|git@github\.com:)?([\w.-]+)\/([\w.-]+?)(?:\.git)?\/?$/
@@ -39,6 +43,34 @@ export function origin(
     ? { commit: source.sha }
     : { ref: source.ref ?? 'HEAD' };
   return { repository: `${match[1]}/${match[2]}`, ...pin, path };
+}
+
+const categoryNames: Record<string, string> = {
+  'business & operations': 'productivity',
+  communication: 'productivity',
+  creativity: 'design',
+  'data & analytics': 'database',
+  'developer tools': 'development',
+  'education & research': 'learning',
+  'scientific research': 'learning',
+};
+
+export function category(name: string | undefined) {
+  const lower = name?.toLowerCase();
+  return lower && (categoryNames[lower] ?? lower);
+}
+
+export function codexDetails(text: string | undefined): { displayName?: string; description?: string } {
+  try {
+    const manifest = JSON.parse(text ?? '');
+    const pick = (value: unknown) => (typeof value === 'string' && value.trim() ? value : undefined);
+    return {
+      displayName: pick(manifest.interface?.displayName),
+      description: pick(manifest.description) ?? pick(manifest.interface?.shortDescription),
+    };
+  } catch {
+    return {};
+  }
 }
 
 export function delivers(preview: { manifest: { skills: unknown[]; mcp_servers: unknown[] } }) {

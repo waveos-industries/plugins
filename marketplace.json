@@ -21,6 +21,13 @@
       "digest_sha256": "42cb966e09d0e0c7151397ca24ae8f04aa97fc651c375a1b94990bcbff733b9e"
     },
     {
+      "name": "adobe",
+      "displayName": "Adobe",
+      "description": "Adobe unlocks more ways to create and get work done from the conversation. Previously available as Photoshop, the Adobe connector now brings creativity and productivity capabilities across Creative Cloud and Acrobat. Describe what you want to make or change, and Adobe can help turn ideas, images, videos, and documents into polished outputs — from editing photos and creating PDFs to designing social assets, resizing videos, searching Creative Cloud assets, and generating data-driven documents.\nKey capabilities:\n\n* Retouch portraits or edit photos in bulk: Drop in photos and describe the look you want — adjust color, lighting, and tone; remove distractions and generate new elements; apply Lightroom presets; remove backgrounds; blur, crop, resize, and expand images.\n* Design from template: Start from an Express template, update text and colors, and then animate for social media or convert to PDF.\n* Refine video for any platform: Upload a horizontal clip and ask to reformat it for YouTube Shorts, Instagram Reels, or any platform. You can also stitch clips into a single sequence.\n* Search and organize creative work: Describe what you're looking for and surface assets from your Creative Cloud library — by subject, style, mood, or content — without browsing folders.\n* Work with PDFs and documents: Create and convert polished PDFs and documents.\n* Create data-driven documents: Describe your output and provide your data — the connector turns raw data or content into formatted, shareable PDFs, including badges, cards, catalogs, and more.\n\nYou can get started as a guest, and sign in with your Adobe account for more capabilities and tools, Creative Cloud storage, and saved work across sessions.",
+      "category": "design",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/adobe"
+    },
+    {
       "name": "adobe-for-creativity",
       "description": "Harness Adobe's creative AI-powered tools to edit images, automate design workflows, and bring creative visions to life — from background removal to vectorization and professional retouching.",
       "category": "design",
@@ -235,6 +242,13 @@
       "digest_sha256": "7916dc78ec9d5a3a950e7e9552eab95af6a8ed9febfd049a3e902719e3f17cbe"
     },
     {
+      "name": "atlassian-rovo",
+      "displayName": "Atlassian Rovo",
+      "description": "Manage Jira and Confluence fast",
+      "category": "productivity",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/atlassian-rovo"
+    },
+    {
       "name": "atlassian-twg-cli",
       "description": "Teamwork Graph CLI is Atlassian's agent-first interface to your entire work context: Jira issues, Confluence pages, Bitbucket PRs, along with your connected third-party data sources. Purpose-built for coding agents like Claude Code (terminal or desktop), and powered by Atlassian's context graph. Try: \"draft a Jira issue from this PR and link it to the epic.\" Using Claude Code in the browser? Install the Atlassian Rovo MCP plugin instead. Run /twg-setup after install to connect Atlassian Teamwork Graph CLI to Claude Code.",
       "category": "productivity",
@@ -404,6 +418,15 @@
       "digest_sha256": "71660b8d83950e5392fc75e22273356c0ae3fdd62c2d1003f7f48a4df306beb0"
     },
     {
+      "name": "boltz-api-cli",
+      "displayName": "Boltz",
+      "description": "Predict structures, screen molecules and proteins, and design binders.",
+      "category": "learning",
+      "license": "MIT",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/boltz-api-cli-31d70cc.tar.gz",
+      "digest_sha256": "75621d587bc9a369f5726eba4ed985fec27b9238a9690e15b932fdf092755701"
+    },
+    {
       "name": "box",
       "description": "Work with your Box content directly from Claude Code — search files, organize folders, collaborate with your team, and use Box AI to answer questions, summarize documents, and extract data without leaving your workflow.",
       "category": "productivity",
@@ -436,6 +459,34 @@
       "category": "automation",
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/browser-use.png",
       "source": "https://github.com/browser-use/plugins/archive/4749bcbfe456e5384b98281a8a66119352197f59.tar.gz#path=browser-use"
+    },
+    {
+      "name": "build-ios-apps",
+      "displayName": "Build iOS Apps",
+      "description": "Build iOS apps with workflows for App Intents, SwiftUI UI work, Simulator mirroring in the Codex in-app browser, performance profiling, leak investigation, and simulator debugging.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/build-ios-apps"
+    },
+    {
+      "name": "build-macos-apps",
+      "displayName": "Build macOS Apps",
+      "description": "Build, run, test, debug, instrument, and implement local macOS apps using Xcode, SwiftUI, AppKit interop, unified logging, and shell-first desktop workflows.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/build-macos-apps"
+    },
+    {
+      "name": "build-web-apps",
+      "displayName": "Build Web Apps",
+      "description": "Build web apps with frontend asset design, browser testing, UI components, payments, and database guidance.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/build-web-apps"
+    },
+    {
+      "name": "build-web-data-visualization",
+      "displayName": "Build Web Data Visualization",
+      "description": "Design, critique, implement, test, and export web data visualizations in Codex, including charts, maps, dashboards, Gantt, UML, scrollytelling, reports, slides, mobile views, shareable state, and advanced WebGL concepts.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/build-web-data-visualization"
     },
     {
       "name": "build-with-wordpress",
@@ -522,6 +573,13 @@
       "digest_sha256": "3ea2d53c1c9e14652d27436db05e7249e4c69d472a0f9758ab5184436c23e426"
     },
     {
+      "name": "chatcut",
+      "displayName": "ChatCut",
+      "description": "Install, open, and connect the signed ChatCut Desktop app from Codex.",
+      "category": "design",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/chatcut"
+    },
+    {
       "name": "chrome-devtools-mcp",
       "description": "Control and inspect a live Chrome browser from your coding agent. Record performance traces, analyze network requests, check console messages with source-mapped stack traces, and automate browser actions with Puppeteer.",
       "category": "development",
@@ -562,6 +620,13 @@
       "category": "productivity",
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/circlebackai.png",
       "source": "https://github.com/circlebackai/claude-code-plugin/archive/a610634c95ab310accf20a0cabdf0fa7ab784fa3.tar.gz"
+    },
+    {
+      "name": "circleci",
+      "displayName": "CircleCI",
+      "description": "Build, test, and deploy any application",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/circleci"
     },
     {
       "name": "ckeditor",
@@ -618,6 +683,13 @@
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/clickhouse.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/clickhouse-best-practices-356a8c1.tar.gz",
       "digest_sha256": "79a1e936953481d6d9d1883c6eb9037d51e9f1186016afc85c0176d3f8bb02d2"
+    },
+    {
+      "name": "clickup",
+      "displayName": "ClickUp",
+      "description": "Turn Codex into your ClickUp command center.",
+      "category": "productivity",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/clickup"
     },
     {
       "name": "cloud-sql-mysql",
@@ -696,6 +768,13 @@
       "digest_sha256": "6aa8216db32b39d2bd43060e926c1c1efc55a494bb25c87804b5d29d27a8e3c8"
     },
     {
+      "name": "codex-security",
+      "displayName": "Codex Security",
+      "description": "Codex Security workflows for security scans, analysis, and investigation.",
+      "category": "security",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/codex-security"
+    },
+    {
       "name": "commit-commands",
       "description": "Commands for git commit workflows including commit, push, and PR creation",
       "category": "productivity",
@@ -722,6 +801,13 @@
       "digest_sha256": "40651e4bc7c283e60c987beabb1a0a0965754900b32b563ccc117b010ec7473c"
     },
     {
+      "name": "consensus",
+      "displayName": "Consensus",
+      "description": "Consensus is the go-to MCP for academic research. Connect directly to 220M+ peer-reviewed papers to search, synthesize, and build structured research outputs from within your conversation.\n\nRun literature reviews, build boolean search strategies, generate bibliographies, identify research gaps, and draft cited content — grounded in studies from PubMed, Semantic Scholar, and ArXiv. Pre-built workflows handle complex tasks in minutes: systematic reviews, curriculum reading lists, grant research with novelty analysis, and clinical evidence synthesis.\n\nBuilt for researchers, students, faculty, and clinicians across biomedical, social science, STEM, and all academic disciplines.",
+      "category": "learning",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/consensus"
+    },
+    {
       "name": "cowork-plugin-management",
       "displayName": "Plugin Management",
       "description": "Create, customize, and manage plugins tailored to your organization's tools and workflows. Configure MCP servers, adjust plugin behavior, and adapt templates to match how your team works.",
@@ -729,6 +815,13 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/cowork-plugin-management-ac1fedc.tar.gz",
       "digest_sha256": "d1bc99be7f229e2e132378b344e66805087c954f2253559ffcd06cde328bb29f"
+    },
+    {
+      "name": "creative-production",
+      "displayName": "Creative Production",
+      "description": "Explore campaign ideas, concept images, mood boards, product placements, ad directions, listing images, social posts, and launch assets.",
+      "category": "design",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/creative-production"
     },
     {
       "name": "crowdsec",
@@ -810,6 +903,13 @@
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/googlecloudplatform.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/data-agent-kit-83c53b5.tar.gz",
       "digest_sha256": "5b66b19ca103b7010b850b2ee1e50aac5f0a30887aa82b6b6f51475c97fff934"
+    },
+    {
+      "name": "data-analytics",
+      "displayName": "Data Analytics",
+      "description": "Answer product and business questions with data",
+      "category": "database",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/data-analytics"
     },
     {
       "name": "data-engineering",
@@ -1089,6 +1189,13 @@
       "source": "https://github.com/fullstorydev/fullstory-skills/archive/ca872d97f5c35dc41ee2eecfc6e392a5895ac171.tar.gz"
     },
     {
+      "name": "game-studio",
+      "displayName": "Game Studio",
+      "description": "Design, prototype, and ship browser games with guided 2D and 3D workflows, asset pipelines, and playtesting support.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/game-studio"
+    },
+    {
       "name": "gc-ai",
       "displayName": "GC AI",
       "description": "Work in your GC AI legal knowledge base from Claude: upload documents, run review playbooks, and ask questions grounded in your own files, all as you.",
@@ -1123,6 +1230,20 @@
       "digest_sha256": "818bd522b64910edfeb45da12676b74b891b6801bbb92428f9f6329276cbbec4"
     },
     {
+      "name": "gmail",
+      "displayName": "Gmail",
+      "description": "Work with Gmail using the configured Gmail app connector.",
+      "category": "productivity",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/gmail"
+    },
+    {
+      "name": "google-calendar",
+      "displayName": "Google Calendar",
+      "description": "Connect Google Calendar for scheduling, availability, daily briefs, and event management.",
+      "category": "productivity",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/google-calendar"
+    },
+    {
       "name": "google-cloud-storage",
       "description": "Official Google Cloud Storage (GCS) plugin. Manage buckets and objects, transfer data, and configure MCP, FUSE, IAM, security, lifecycle rules, signed URLs, Terraform, and the CLI.",
       "category": "deployment",
@@ -1130,6 +1251,13 @@
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/google-cloud-storage-c7e3eee.tar.gz",
       "digest_sha256": "3148e48b64f7aae7fe7366ac10b80ac3ae92b661b104b836ede3e51e2e1afd87"
+    },
+    {
+      "name": "google-drive",
+      "displayName": "Google Drive",
+      "description": "Use Google Drive as the single entrypoint for Drive, Docs, Sheets, and Slides work.",
+      "category": "productivity",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/google-drive"
     },
     {
       "name": "govtribe",
@@ -1167,6 +1295,13 @@
       "digest_sha256": "b217c316a58e9a85e2a6b562a90d96b75fb9026c2d738e6d741ede269eafba41"
     },
     {
+      "name": "granola",
+      "displayName": "Granola",
+      "description": "Granola MCP connects your meeting history to ChatGPT so your assistant can pull real context from past conversations while you work.\n\nUse MCP when you're already working on something bigger:\n\n-   Writing PRDs or proposals: Pull customer feedback, stakeholder input, and decisions from relevant meetings directly into your draft\n    \n-   Building presentations or reports: Combine insights from multiple conversations with your other research and data\n    \n-   Coding with context: Give your AI the project background, requirements, and technical decisions discussed in planning meetings\n    \n-   Strategic analysis: Merge meeting insights with documents, data, and other sources for comprehensive analysis\n    \nHow it works:\n\nYour AI assistant can search your Granola meetings by topic, person, company, or timeframe - then cite specific conversations in its responses. No more switching tabs to find \"what the customer said\" or \"when we decided that.\"\n\nThe difference:\n\nInstead of copy-pasting meeting notes into prompts, your AI pulls exactly what it needs from your meeting history automatically. You stay focused on the work, not the research or context.",
+      "category": "productivity",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/granola"
+    },
+    {
       "name": "grasp",
       "displayName": "Grasp",
       "description": "Deal-work workflows powered by Grasp company lookup, table creation, import, buyer, transaction, table enrichment, contact, and market research tools.",
@@ -1190,6 +1325,13 @@
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/growthbook.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/growthbook-7a84f33.tar.gz",
       "digest_sha256": "2888fb63d2ef608731ad9f60d37332624a51597963af644582dbc4def397cb1b"
+    },
+    {
+      "name": "higgsfield",
+      "displayName": "Higgsfield",
+      "description": "Generate images and videos from a text prompt or your own photo. Turn a product shot into a video ad, restyle a photo, animate a still, or build a two-minute narrated explainer. Every major image and video model in one place.",
+      "category": "design",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/higgsfield"
     },
     {
       "name": "honeycomb",
@@ -1367,6 +1509,13 @@
       "source": "https://github.com/legalzoom/claude-plugins/archive/f9fd8a0ca6e1421bc1aacb113a109663a7a6f6d8.tar.gz#path=plugins/legalzoom"
     },
     {
+      "name": "life-science-research",
+      "displayName": "Life Science Research",
+      "description": "General life-sciences research workflows with query routing, evidence synthesis, and optional parallel subagent analysis across genetics, omics, biology, chemistry, structure, clinical evidence, and public dataset discovery.",
+      "category": "learning",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/life-science-research"
+    },
+    {
       "name": "linear",
       "description": "Linear issue tracking integration. Create issues, manage projects, update statuses, search across workspaces, and streamline your software development workflow with Linear's modern issue tracker.",
       "category": "productivity",
@@ -1448,6 +1597,13 @@
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/lusha-oss.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/lusha-4bcf5c7.tar.gz",
       "digest_sha256": "838889978bcb6874b20bc59186a9e31903ff70f6ebc7c379fedf04a11e3083ef"
+    },
+    {
+      "name": "magicpath",
+      "displayName": "MagicPath",
+      "description": "Use MagicPath to find, inspect, install, create, and edit UI components from Codex.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/magicpath"
     },
     {
       "name": "mapbox",
@@ -1575,6 +1731,15 @@
       "digest_sha256": "1de57bfb49328d5f1e078287fe2ab374941eabdcdd82511f7d4f479c0066b260"
     },
     {
+      "name": "mixpanel-headless",
+      "displayName": "Mixpanel Headless",
+      "description": "Analyze Mixpanel data with the mixpanel_headless Python SDK and Codex skills.",
+      "category": "database",
+      "license": "MIT",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/mixpanel-headless-31d70cc.tar.gz",
+      "digest_sha256": "aabeee245ccd4c37f78d04b5c7452d248bb77f77bf61d6f22e7f9265dca24614"
+    },
+    {
       "name": "mlflow",
       "description": "Skills for tracing, evaluating, and improving AI agents with MLflow. Supports the full agent improvement loop: instrument → trace → evaluate → iterate → validate.",
       "category": "monitoring",
@@ -1677,6 +1842,13 @@
       "source": "https://github.com/newrelic/claude-code-plugin/archive/f8e5f8b62139072a22153ec92de1c0cc1af2f56a.tar.gz"
     },
     {
+      "name": "ngs-analysis",
+      "displayName": "Life Sciences NGS Analysis",
+      "description": "Guided NGS intake, local execution, and public-pipeline routing for BCL, FASTQ, DNA variant, RNA-seq, single-cell, epigenomics, amplicon, and metagenomics analyses, with deeper decision skills for high-risk assay branches.",
+      "category": "learning",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/ngs-analysis"
+    },
+    {
       "name": "nightvision",
       "description": "Skills for working with NightVision, a DAST and API Discovery platform that finds exploitable vulnerabilities in web applications and REST APIs",
       "category": "security",
@@ -1711,11 +1883,32 @@
       "source": "https://github.com/makenotion/claude-code-notion-plugin/archive/9847f2aa1a15f25df35ed1fb7b4557dbb60cd651.tar.gz"
     },
     {
+      "name": "nvidia",
+      "displayName": "NVIDIA",
+      "description": "Skills for NVIDIAs ecosystem spans GPU acceleration, CUDA, AI agents, inference, robotics, Physical AI, Omniverse, and simulation. This plugin helps you understand the pieces, choose a path, validate your setup, and build practical NVIDIA-powered workflows.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/nvidia"
+    },
+    {
       "name": "nvidia-skills",
       "description": "Find the right NVIDIA skill for GPU acceleration, CUDA, AI agents, data loading, training, inference, robotics, Physical AI, Omniverse, simulation, and other NVIDIA-powered workflows.",
       "category": "development",
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/nvidia.png",
       "source": "https://github.com/NVIDIA/skills/archive/029363a2023c0b24b1a75ddbeac11cd286d74afb.tar.gz#path=plugins/nvidia-skills"
+    },
+    {
+      "name": "openai-ads-conversions",
+      "displayName": "OpenAI Ads Conversions",
+      "description": "Set up OpenAI Ads Measurement Pixel and optional Conversions API instrumentation.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/openai-ads-conversions"
+    },
+    {
+      "name": "openai-developers",
+      "displayName": "OpenAI Developers",
+      "description": "Build with OpenAI APIs, Agents SDK, and ChatGPT Apps, and create and save OpenAI API keys from Codex.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/openai-developers"
     },
     {
       "name": "operations",
@@ -1884,6 +2077,13 @@
       "digest_sha256": "bcbb4cc0e109c5b1f9aea57a526fb4dbdb80e2fce7c100564a02ee3ccc89e1ae"
     },
     {
+      "name": "plugin-eval",
+      "displayName": "Plugin Eval",
+      "description": "Evaluate Codex skills and plugins from chat with a beginner-friendly start command, local-first reports, token budget explanations, and guided benchmarking.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/plugin-eval"
+    },
+    {
       "name": "postiz",
       "description": "Social media automation CLI for scheduling posts, managing integrations, uploading media, and tracking analytics across 28+ platforms including X, LinkedIn, Reddit, YouTube, TikTok, Instagram, and more",
       "category": "productivity",
@@ -1924,6 +2124,13 @@
       "source": "https://github.com/prisma/claude-plugin/archive/82edd74d81892bcccf7294cbbf76752d76391da5.tar.gz"
     },
     {
+      "name": "product-design",
+      "displayName": "Product Design",
+      "description": "The Product Design plugin is built for turning early ideas into prototypes teams can review. It starts design and build work by confirming the brief, then helps teams explore product directions, audit user flows, prototype from a live URL, and make static screenshots interactive.",
+      "category": "design",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/product-design"
+    },
+    {
       "name": "product-management",
       "displayName": "Product Management",
       "description": "Write feature specs, plan roadmaps, and synthesize user research faster. Keep stakeholders updated and stay ahead of the competitive landscape.",
@@ -1958,6 +2165,13 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/project-artifact-c976f69.tar.gz",
       "digest_sha256": "058fc02df266b5f94ad46a8a3496e03dfb664cd6d30bfe078fcf19fc5c805f9e"
+    },
+    {
+      "name": "public-equity-investing",
+      "displayName": "Public Equity Investing",
+      "description": "Public equity investing workflows for listed-company research, earnings analysis, valuation, model updates, long/short pitches, catalysts, thesis tracking, ETF/index and constituent diligence, sell-side research notes, risk sizing, hedging, dashboards, and investment memos.",
+      "category": "finance",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/public-equity-investing"
     },
     {
       "name": "pydantic-ai",
@@ -2064,6 +2278,13 @@
       "license": "MIT",
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/digital-process-tools.png",
       "source": "https://github.com/Digital-Process-Tools/claude-remember/archive/ccd45061ee4b0dcf0a8245ca1d344ab61d4e110b.tar.gz"
+    },
+    {
+      "name": "remotion",
+      "displayName": "Remotion",
+      "description": "Remotion video creation skills — best practices, animations, audio, captions, 3D, and more for building programmatic videos with React.",
+      "category": "design",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/remotion"
     },
     {
       "name": "render",
@@ -2275,6 +2496,13 @@
       "digest_sha256": "dd4475cad8ceefd7794840e3af0e131ae23caecfe5abf7a8210e8a7abb9121a6"
     },
     {
+      "name": "shopify",
+      "displayName": "Shopify",
+      "description": "Shopify for ChatGPT makes store building and management as easy as having a conversation. Effortlessly connect your existing store or create a new online store by describing your business. Simply chat to add products, adjust inventory across locations, create discount codes, browse recent orders, view customer details, or pull analytics on your store’s performance.",
+      "category": "productivity",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/shopify"
+    },
+    {
       "name": "shopify-ai-toolkit",
       "description": "Shopify's AI Toolkit provides 18 development skills for building on the Shopify platform, covering documentation search, API schema access, GraphQL and Liquid code validation, Hydrogen storefronts, Polaris UI extensions, store management via CLI, and onboarding guidance for both developers and merchants.",
       "category": "development",
@@ -2456,12 +2684,28 @@
       "digest_sha256": "f411838aa0bf2d842aa9ee6db7cc9c9c6a73e3944edf6fb30cad26fb56d9e870"
     },
     {
+      "name": "temporal",
+      "displayName": "Temporal",
+      "description": "Comprehensive skill for the entire Temporal lifecycle — developing applications, using the Temporal CLI, running and managing Temporal Server, and working with Temporal Cloud.",
+      "category": "development",
+      "license": "MIT",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/temporal-31d70cc.tar.gz",
+      "digest_sha256": "d3317422c1ed4b6d05685e1111ee100926b01a17afd7474853eaf3b8e0768f6b"
+    },
+    {
       "name": "terraform",
       "description": "The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development.",
       "category": "development",
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/terraform-c976f69.tar.gz",
       "digest_sha256": "53484e3817262548c7c1bfe3cf3f130584c991794e268b2e7e3f2233277235ea"
+    },
+    {
+      "name": "test-android-apps",
+      "displayName": "Test Android Apps",
+      "description": "Test Android apps with emulator workflows for reproduction, screenshots, UI inspection, log capture, and performance profiling.",
+      "category": "development",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/test-android-apps"
     },
     {
       "name": "tinyfish",
@@ -2677,6 +2921,14 @@
       "source": "https://github.com/zocks-communications/zocks-agent-plugins/archive/a3e445c139665055c2f22f25c9a9f8721a7c6355.tar.gz"
     },
     {
+      "name": "zoom",
+      "displayName": "Zoom",
+      "description": "Smart meeting insights from Zoom",
+      "category": "productivity",
+      "license": "MIT",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/zoom"
+    },
+    {
       "name": "zoom-plugin",
       "description": "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows.",
       "category": "development",
@@ -2693,6 +2945,13 @@
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/zoominfo.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/zoominfo-31a1ec5.tar.gz",
       "digest_sha256": "0502e80bfade76d47678948d5caee14f0a279b9253940c556e569d89619724b9"
+    },
+    {
+      "name": "zotero",
+      "displayName": "Zotero",
+      "description": "Work with Zotero from Codex: search your library, export BibTeX, insert citations, and import references through the Zotero desktop app.",
+      "category": "learning",
+      "source": "https://github.com/openai/plugins/archive/31d70cc1dabdeb08f4e12e9b2209de4d262e7f96.tar.gz#path=plugins/zotero"
     },
     {
       "name": "zyte-web-data",

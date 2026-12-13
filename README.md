@@ -2,7 +2,9 @@
 
 The plugin catalog of [WaveOS](https://github.com/waveos-industries/waveos). Every project gets it as the `waveos-plugins` source in the Marketplace.
 
-The list is generated from the plugin marketplaces of [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) and [`anthropics/knowledge-work-plugins`](https://github.com/anthropics/knowledge-work-plugins). WaveOS reads only this repository; it does not query those marketplaces. This project is not affiliated with Anthropic or with any plugin publisher.
+The list is generated from the plugin marketplaces of [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official), [`anthropics/knowledge-work-plugins`](https://github.com/anthropics/knowledge-work-plugins) and, third, [`openai/plugins`](https://github.com/openai/plugins). When a name appears in more than one, the first upstream wins. WaveOS reads only this repository; it does not query those marketplaces. This project is not affiliated with Anthropic, OpenAI or any plugin publisher.
+
+`openai/plugins` keeps its marketplace in `.agents/plugins/marketplace.json`, has no license file at its root, and its entries carry no description or display name, so those are read from each plugin's `.codex-plugin/plugin.json`. A plugin of that repository is copied only when its own folder has a permissive license; otherwise it points to the publisher's archive.
 
 ## What WaveOS loads
 
@@ -23,7 +25,7 @@ Plugins left out, and why, are listed in [`report.json`](report.json).
 
 ## Icons
 
-A plugin shows the GitHub avatar of the organization that owns its repository. Plugins that live inside the two marketplaces, or that belong to a personal account, have no icon unless `icons.json` sets one. Logos are trademarks of their owners and are used only to identify the publisher.
+A plugin shows the GitHub avatar of the organization that owns its repository. Plugins that live inside the marketplaces, or that belong to a personal account, have no icon unless `icons.json` sets one. Logos are trademarks of their owners and are used only to identify the publisher.
 
 ## Files
 
@@ -37,7 +39,7 @@ A plugin shows the GitHub avatar of the organization that owns its repository. P
 | `report.json` | Counts and exclusions. Generated. |
 | `categories.json` | Categories for plugins whose marketplace declares none. Edited by hand. |
 | `exclusions.json` | Plugins kept out on purpose, as `"name": "reason"`. Edited by hand. |
-| `upstream/` | Licenses of the two marketplaces. |
+| `upstream/` | Licenses of the marketplaces that have one. |
 
 ## Regenerate
 
@@ -59,7 +61,7 @@ The [`Refresh catalog`](.github/workflows/refresh.yml) workflow runs every Monda
 
 ## Contributing
 
-- A new plugin belongs in one of the two upstream marketplaces; it arrives here on the next refresh.
+- A new plugin belongs in one of the upstream marketplaces; it arrives here on the next refresh.
 - A missing or wrong category: edit `categories.json` and regenerate.
 - A broken entry, or a publisher who wants a plugin removed: [open an issue](https://github.com/waveos-industries/plugins/issues).
 - To remove a plugin, add it to `exclusions.json` with the reason, then regenerate. Already installed copies are not affected.
