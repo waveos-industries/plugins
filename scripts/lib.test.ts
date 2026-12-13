@@ -169,8 +169,9 @@ test('keeps a saved avatar, applies overrides and drops unused files', async () 
       { name: 'tool', owner: 'Acme' },
       { name: 'mine', owner: 'someone' },
       { name: 'other', owner: 'someone' },
+      { name: 'plain', owner: 'Acme' },
     ],
-    overrides: { mine: 'icons/custom/own.png' },
+    overrides: { mine: 'icons/custom/own.png', plain: '' },
     types: { Acme: 'Organization', someone: 'User' },
     refresh: false,
   });
