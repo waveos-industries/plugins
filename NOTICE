@@ -14,3 +14,7 @@ none. They are not relicensed by this repository.
 
 Entries that point to a publisher archive, and the remote services that plugins
 connect to, are governed by the publisher's licenses and terms.
+
+Images under icons/ are logos of the plugin publishers. They are trademarks of
+their owners, are used only to identify the publisher, and are not covered by
+the MIT License. A publisher can ask for a logo to be removed by opening an issue.

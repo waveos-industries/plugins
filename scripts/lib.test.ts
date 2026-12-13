@@ -1,8 +1,9 @@
-import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { expect, test } from 'bun:test';
 import { problems } from './check';
+import { applyIcons, imageExtension } from './icons';
 import { delivers, detectLicense, origin, pack, published, transient } from './lib';
 
 const sha = 'a'.repeat(40);
@@ -147,4 +148,37 @@ test('retries only download failures', () => {
   expect(transient('wave: Extension download returned HTTP 503')).toBe(true);
   expect(transient('wave: Extension download returned HTTP 404')).toBe(false);
   expect(transient('wave: Extension declares too many inputs')).toBe(false);
+});
+
+test('accepts only raster images as icons', () => {
+  expect(imageExtension(Buffer.from('89504e470d0a', 'hex'))).toBe('png');
+  expect(imageExtension(Buffer.from('ffd8ffe0', 'hex'))).toBe('jpg');
+  expect(imageExtension(Buffer.from('47494638', 'hex'))).toBe('gif');
+  expect(imageExtension(Buffer.from('<svg></svg>'))).toBeUndefined();
+});
+
+test('keeps a saved avatar, applies overrides and drops unused files', async () => {
+  const root = mkdtempSync(join(tmpdir(), 'icons-'));
+  mkdirSync(join(root, 'icons/github'), { recursive: true });
+  mkdirSync(join(root, 'icons/custom'), { recursive: true });
+  for (const file of ['github/acme.png', 'github/gone.png', 'custom/own.png'])
+    writeFileSync(join(root, 'icons', file), 'image');
+
+  const found = await applyIcons(root, {
+    plugins: [
+      { name: 'tool', owner: 'Acme' },
+      { name: 'mine', owner: 'someone' },
+      { name: 'other', owner: 'someone' },
+    ],
+    overrides: { mine: 'icons/custom/own.png' },
+    types: { Acme: 'Organization', someone: 'User' },
+    refresh: false,
+  });
+
+  expect(Object.fromEntries(found.icons)).toEqual({
+    tool: `${published}/icons/github/acme.png`,
+    mine: `${published}/icons/custom/own.png`,
+  });
+  expect(readdirSync(join(root, 'icons/github'))).toEqual(['acme.png']);
+  rmSync(root, { recursive: true, force: true });
 });

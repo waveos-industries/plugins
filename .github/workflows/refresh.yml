@@ -34,6 +34,7 @@ jobs:
       - name: Regenerate from the latest upstream commits
         env:
           WAVE_BIN: ${{ github.workspace }}/.cache/waveos/target/release/wave
+          GITHUB_TOKEN: ${{ github.token }}
         run: bun scripts/generate.ts --refresh
       - name: Check the generated catalog
         run: bun run check
@@ -41,7 +42,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- marketplace.json; then
+          if [ -z "$(git status --porcelain -- marketplace.json icons)" ]; then
             echo "No changes."
             exit 0
           fi
@@ -65,7 +66,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -C chore/weekly-refresh
-          git add -A -- marketplace.json report.json sources.lock.json artifacts upstream
+          git add -A -- marketplace.json report.json sources.lock.json artifacts upstream icons
           git commit -m "chore: refresh plugin catalog"
           git push --force origin chore/weekly-refresh
           number=$(gh pr list --head chore/weekly-refresh --state open --json number --jq '.[0].number')
