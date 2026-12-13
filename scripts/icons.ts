@@ -18,15 +18,22 @@ export function imageExtension(bytes: Uint8Array): string | undefined {
   if (head === '47494638') return 'gif';
 }
 
+export function outOfQuota(response: Response) {
+  return (
+    response.status === 429 ||
+    (response.status === 403 && response.headers.get('x-ratelimit-remaining') === '0')
+  );
+}
+
 async function accountType(owner: string): Promise<string | undefined> {
   const token = process.env.GITHUB_TOKEN;
   const response = await fetch(`https://api.github.com/users/${owner}`, {
     headers: token ? { authorization: `Bearer ${token}` } : {},
     signal: AbortSignal.timeout(30_000),
   });
-  if (response.status === 403 || response.status === 429)
-    throw new Error('GitHub API rate limit: set GITHUB_TOKEN');
+  if (outOfQuota(response)) throw new Error('GitHub API rate limit: set GITHUB_TOKEN');
   if (response.ok) return ((await response.json()) as { type: string }).type;
+  console.warn(`No account type for ${owner}: ${response.status} ${(await response.text()).slice(0, 200)}`);
 }
 
 async function download(owner: string): Promise<{ bytes: Uint8Array; extension: string } | undefined> {
@@ -52,7 +59,7 @@ export async function applyIcons(root: string, { plugins, overrides, types, refr
   const queue = [...new Set(plugins.flatMap(plugin => plugin.owner ?? []))];
   const worker = async () => {
     for (let owner = queue.shift(); owner; owner = queue.shift()) {
-      const type = (!refresh && types[owner]) || (await accountType(owner)) || types[owner];
+      const type = types[owner] || (await accountType(owner));
       if (!type) continue;
       found[owner] = type;
       if (type !== 'Organization') continue;

@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { expect, test } from 'bun:test';
 import { problems } from './check';
-import { applyIcons, imageExtension } from './icons';
+import { applyIcons, imageExtension, outOfQuota } from './icons';
 import { delivers, detectLicense, origin, pack, published, transient } from './lib';
 
 const sha = 'a'.repeat(40);
@@ -182,4 +182,39 @@ test('keeps a saved avatar, applies overrides and drops unused files', async () 
   });
   expect(readdirSync(join(root, 'icons/github'))).toEqual(['acme.png']);
   rmSync(root, { recursive: true, force: true });
+});
+
+test('looks up only new owners and survives a refused one', async () => {
+  const root = mkdtempSync(join(tmpdir(), 'lookups-'));
+  const asked: string[] = [];
+  const real = globalThis.fetch;
+  globalThis.fetch = (async (url: string) => {
+    asked.push(url);
+    return new Response('IP allow list', { status: 403 });
+  }) as unknown as typeof fetch;
+  try {
+    const found = await applyIcons(root, {
+      plugins: [
+        { name: 'known', owner: 'saved' },
+        { name: 'new', owner: 'restricted' },
+      ],
+      overrides: {},
+      types: { saved: 'User' },
+      refresh: true,
+    });
+
+    expect(asked).toEqual(['https://api.github.com/users/restricted']);
+    expect(found.types).toEqual({ saved: 'User' });
+  } finally {
+    globalThis.fetch = real;
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('stops when the API quota is used up', () => {
+  expect(outOfQuota(new Response('', { status: 429 }))).toBe(true);
+  expect(
+    outOfQuota(new Response('', { status: 403, headers: { 'x-ratelimit-remaining': '0' } }))
+  ).toBe(true);
+  expect(outOfQuota(new Response('', { status: 403 }))).toBe(false);
 });
