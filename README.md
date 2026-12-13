@@ -21,12 +21,18 @@ Each plugin is pinned to one commit and must pass `wave extension preview`.
 
 Plugins left out, and why, are listed in [`report.json`](report.json).
 
+## Icons
+
+A plugin shows the GitHub avatar of the organization that owns its repository. Plugins that live inside the two marketplaces, or that belong to a personal account, have no icon unless `icons.json` sets one. Logos are trademarks of their owners and are used only to identify the publisher.
+
 ## Files
 
 | File | Content |
 | --- | --- |
 | `marketplace.json` | The catalog WaveOS reads. Generated. |
 | `artifacts/` | Copied plugins. Generated. |
+| `icons/github/` | Avatar of the organization that publishes each plugin. Generated. |
+| `icons.json` | Icon overrides, as `"name": "icons/custom/file.png"`. Edited by hand. |
 | `sources.lock.json` | The commit of every upstream and plugin. Generated. |
 | `report.json` | Counts and exclusions. Generated. |
 | `categories.json` | Categories for plugins whose marketplace declares none. Edited by hand. |
@@ -38,6 +44,7 @@ Plugins left out, and why, are listed in [`report.json`](report.json).
 Requires Bun 1.4, Git, curl, tar and a built `wave` binary. By default the generator uses `../waveos/target/debug/wave`; set `WAVE_BIN` to use another one.
 
 ```sh
+# set GITHUB_TOKEN to look up new publishers without hitting the API limit
 bun run generate            # rebuild from the commits in sources.lock.json
 bun run generate --refresh  # move to the latest upstream commits
 bun run test

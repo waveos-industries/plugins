@@ -2,7 +2,13 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { published } from './lib';
 
-type Entry = { name: string; category?: string; source: string; digest_sha256?: string };
+type Entry = {
+  name: string;
+  category?: string;
+  icon?: string;
+  source: string;
+  digest_sha256?: string;
+};
 
 const pinned =
   /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/archive\/[0-9a-f]{40}\.tar\.gz(#path=(?!.*\.\.)[^#]+)?$/;
@@ -14,13 +20,15 @@ export function problems(root: string): string[] {
   const found: string[] = [];
   const names = new Set<string>();
   const used = new Set<string>();
-  for (const { name, category, source, digest_sha256 } of plugins) {
+  for (const { name, category, icon, source, digest_sha256 } of plugins) {
     const fail = (message: string) => found.push(`${name}: ${message}`);
     if (names.has(name)) fail('listed twice');
     names.add(name);
     if (!/^[\w-]+$/.test(name)) fail('invalid name');
     if (Object.hasOwn(exclusions, name)) fail('is in exclusions.json');
     if (!category) fail('has no category');
+    if (icon && !(icon.startsWith(`${published}/icons/`) && existsSync(join(root, icon.slice(published.length + 1)))))
+      fail('icon is not a file of this repository');
     if (!source.startsWith(`${published}/artifacts/`)) {
       if (!pinned.test(source)) fail('source is not pinned to a commit');
       continue;

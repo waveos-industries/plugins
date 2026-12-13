@@ -12,6 +12,7 @@ import {
 } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve, sep } from "node:path";
+import { applyIcons } from "./icons";
 import { type Source, TooLarge, delivers, detectLicense, origin, pack, published, transient } from "./lib";
 
 const upstreams = ["anthropics/claude-plugins-official", "anthropics/knowledge-work-plugins"];
@@ -36,14 +37,21 @@ type Listed = {
   description?: string;
   category?: string;
   license?: string;
+  icon?: string;
   source: string;
   digest_sha256?: string;
 };
-type Lock = { upstream: Record<string, string>; plugins: Record<string, string> };
+type Lock = {
+  upstream: Record<string, string>;
+  plugins: Record<string, string>;
+  owners?: Record<string, string>;
+};
 
 const previous: Lock =
   !refresh && existsSync(lockFile) ? JSON.parse(readFileSync(lockFile, "utf8")) : { upstream: {}, plugins: {} };
 const lock: Lock = { upstream: {}, plugins: {} };
+const owners = new Map<string, string>();
+const overrides: Record<string, string> = JSON.parse(readFileSync(join(root, "icons.json"), "utf8"));
 
 async function run(command: string[], cwd = root) {
   const child = Bun.spawn(command, { cwd, stdout: "pipe", stderr: "pipe", timeout: 300_000 });
@@ -110,6 +118,7 @@ async function candidate(
   if (!from) throw new Error("source is not on GitHub or leaves its repository");
   const commit = from.commit ?? previous.plugins[plugin.name] ?? (await resolveCommit(from.repository, from.ref!));
   lock.plugins[plugin.name] = commit;
+  if (!upstreams.includes(from.repository)) owners.set(plugin.name, from.repository.split("/")[0]);
   const repository = realpathSync(await tree(from.repository, commit));
   const directory = join(repository, from.path);
   if (!existsSync(directory)) throw new Error("plugin folder not found");
@@ -123,6 +132,7 @@ async function candidate(
     description: plugin.description,
     category: plugin.category ?? categories[plugin.name],
     license,
+    icon: undefined as string | undefined,
   };
   const pointer = {
     listed: {
@@ -223,19 +233,30 @@ async function main(): Promise<void> {
   for (const { listed: entry, archive } of listed.values())
     if (archive) writeFileSync(join(artifacts, entry.source.split("/").pop()!), archive);
   const plugins = [...listed.values()].map((found) => found.listed).sort(byName);
+  const known: Lock = existsSync(lockFile) ? JSON.parse(readFileSync(lockFile, "utf8")) : lock;
+  const found = await applyIcons(root, {
+    plugins: plugins.map(({ name }) => ({ name, owner: owners.get(name) })),
+    overrides,
+    types: known.owners ?? {},
+    refresh,
+  });
+  for (const plugin of plugins) plugin.icon = found.icons.get(plugin.name);
   const write = (name: string, value: unknown) =>
     writeFileSync(join(root, name), `${JSON.stringify(value, null, 2)}\n`);
   write("marketplace.json", { name: "waveos-plugins", plugins });
   write("sources.lock.json", {
     upstream: lock.upstream,
     plugins: Object.fromEntries(Object.entries(lock.plugins).sort()),
+    owners: Object.fromEntries(Object.entries(found.types).sort()),
   });
   write("report.json", {
     listed: plugins.length,
     copied: readdirSync(artifacts).length,
     excluded: excluded.sort(byName),
   });
-  console.log(`${plugins.length} listed, ${readdirSync(artifacts).length} copied, ${excluded.length} excluded`);
+  console.log(
+    `${plugins.length} listed, ${readdirSync(artifacts).length} copied, ${excluded.length} excluded, ${found.icons.size} with an icon`,
+  );
 }
 
 await main();
