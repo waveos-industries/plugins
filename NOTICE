@@ -1,8 +1,16 @@
 WaveOS plugins
 
-Plugin names, descriptions and categories come from anthropics/claude-plugins-official
-and anthropics/knowledge-work-plugins. Their licenses are under upstream/.
+The MIT License in LICENSE covers the code and documentation of this repository.
+It does not cover third-party content, which keeps its own license and terms.
+
+Plugin names, descriptions and categories in marketplace.json come from
+anthropics/claude-plugins-official and anthropics/knowledge-work-plugins, both
+under the Apache License 2.0. Their license files are under upstream/.
 
 Files under artifacts/ are unmodified copies of third-party plugins, except that
-internal symbolic links are replaced by the files they point to. Each archive keeps
-its own license and notice files.
+internal symbolic links are replaced by the files they point to, and the LICENSE
+and NOTICE files of the source repository are added when the plugin folder has
+none. They are not relicensed by this repository.
+
+Entries that point to a publisher archive, and the remote services that plugins
+connect to, are governed by the publisher's licenses and terms.

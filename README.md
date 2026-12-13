@@ -1,0 +1,59 @@
+# WaveOS plugins
+
+The plugin catalog of [WaveOS](https://github.com/waveos-industries/waveos). Every project gets it as the `waveos-plugins` source in the Marketplace.
+
+The list is generated from the plugin marketplaces of [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) and [`anthropics/knowledge-work-plugins`](https://github.com/anthropics/knowledge-work-plugins). WaveOS reads only this repository; it does not query those marketplaces. This project is not affiliated with Anthropic or with any plugin publisher.
+
+## What WaveOS loads
+
+WaveOS loads the **skills** and **MCP servers** of a plugin, and asks for its `userConfig` values on install. Commands, agents and hooks are not loaded. A plugin with none of the two loaded parts is not listed.
+
+A plugin is third-party software that runs under your local account. Review the source and the MCP servers shown in the install dialog before you confirm. Passing the checks below is not a security audit.
+
+## How an entry is built
+
+Each plugin is pinned to one commit and must pass `wave extension preview`.
+
+| Case | Where it is installed from |
+| --- | --- |
+| Apache-2.0, MIT, BSD or ISC license, up to 5 MB and 2000 files | A copy in `artifacts/`, checked by SHA-256 on install. Internal symbolic links are replaced by their files. |
+| Any other license, or a larger plugin | The publisher's GitHub archive at the pinned commit. A plugin in a subfolder is addressed with `#path=folder`. |
+
+Plugins left out, and why, are listed in [`report.json`](report.json).
+
+## Files
+
+| File | Content |
+| --- | --- |
+| `marketplace.json` | The catalog WaveOS reads. Generated. |
+| `artifacts/` | Copied plugins. Generated. |
+| `sources.lock.json` | The commit of every upstream and plugin. Generated. |
+| `report.json` | Counts and exclusions. Generated. |
+| `categories.json` | Categories for plugins whose marketplace declares none. Edited by hand. |
+| `upstream/` | Licenses of the two marketplaces. |
+
+## Regenerate
+
+Requires Bun 1.4, Git, curl, tar and a built `wave` binary. By default the generator uses `../waveos/target/debug/wave`; set `WAVE_BIN` to use another one.
+
+```sh
+bun run generate            # rebuild from the commits in sources.lock.json
+bun run generate --refresh  # move to the latest upstream commits
+bun run test
+```
+
+Do not edit generated files by hand. Read the diff of `marketplace.json` and `report.json` before committing: a failed download removes the plugin from that run.
+
+## Weekly refresh
+
+The [`Refresh catalog`](.github/workflows/refresh.yml) workflow runs every Monday and on demand. It regenerates with `--refresh` and opens a pull request listing what was added and removed. Nothing is published until that pull request is merged.
+
+## Contributing
+
+- A new plugin belongs in one of the two upstream marketplaces; it arrives here on the next refresh.
+- A missing or wrong category: edit `categories.json` and regenerate.
+- A broken entry, or a publisher who wants a plugin removed: [open an issue](https://github.com/waveos-industries/plugins/issues).
+
+## License
+
+The code and documentation of this repository are under the [MIT License](LICENSE). Plugins keep their own licenses and terms; see [NOTICE](NOTICE).
