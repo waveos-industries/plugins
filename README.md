@@ -30,6 +30,7 @@ Plugins left out, and why, are listed in [`report.json`](report.json).
 | `sources.lock.json` | The commit of every upstream and plugin. Generated. |
 | `report.json` | Counts and exclusions. Generated. |
 | `categories.json` | Categories for plugins whose marketplace declares none. Edited by hand. |
+| `exclusions.json` | Plugins kept out on purpose, as `"name": "reason"`. Edited by hand. |
 | `upstream/` | Licenses of the two marketplaces. |
 
 ## Regenerate
@@ -40,6 +41,7 @@ Requires Bun 1.4, Git, curl, tar and a built `wave` binary. By default the gener
 bun run generate            # rebuild from the commits in sources.lock.json
 bun run generate --refresh  # move to the latest upstream commits
 bun run test
+bun run check              # the committed files agree with each other
 ```
 
 Do not edit generated files by hand. Read the diff of `marketplace.json` and `report.json` before committing: a failed download removes the plugin from that run.
@@ -53,6 +55,7 @@ The [`Refresh catalog`](.github/workflows/refresh.yml) workflow runs every Monda
 - A new plugin belongs in one of the two upstream marketplaces; it arrives here on the next refresh.
 - A missing or wrong category: edit `categories.json` and regenerate.
 - A broken entry, or a publisher who wants a plugin removed: [open an issue](https://github.com/waveos-industries/plugins/issues).
+- To remove a plugin, add it to `exclusions.json` with the reason, then regenerate. Already installed copies are not affected.
 
 ## License
 

@@ -35,6 +35,8 @@ jobs:
         env:
           WAVE_BIN: ${{ github.workspace }}/.cache/waveos/target/release/wave
         run: bun scripts/generate.ts --refresh
+      - name: Check the generated catalog
+        run: bun run check
       - name: Open or update the pull request
         env:
           GH_TOKEN: ${{ github.token }}

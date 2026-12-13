@@ -2,7 +2,8 @@ import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from 'node
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { expect, test } from 'bun:test';
-import { delivers, detectLicense, origin, pack } from './lib';
+import { problems } from './check';
+import { delivers, detectLicense, origin, pack, published, transient } from './lib';
 
 const sha = 'a'.repeat(40);
 const upstream = { repository: 'anthropics/official', commit: sha };
@@ -92,4 +93,58 @@ test('keeps only plugins that give WaveOS a skill or a server', () => {
   expect(delivers({ manifest: { skills: [{}], mcp_servers: [] } })).toBe(true);
   expect(delivers({ manifest: { skills: [], mcp_servers: [{}] } })).toBe(true);
   expect(delivers({ manifest: { skills: [], mcp_servers: [] } })).toBe(false);
+});
+
+test('reports a catalog that does not match its files', () => {
+  const root = mkdtempSync(join(tmpdir(), 'catalog-'));
+  mkdirSync(join(root, 'artifacts'));
+  writeFileSync(join(root, 'artifacts/good.tar.gz'), 'good');
+  writeFileSync(join(root, 'artifacts/orphan.tar.gz'), 'orphan');
+  const write = (name: string, value: unknown) =>
+    writeFileSync(join(root, name), JSON.stringify(value));
+  const entry = (name: string, source: string, digest_sha256?: string) => ({
+    name,
+    category: 'development',
+    source,
+    digest_sha256,
+  });
+  const good = entry(
+    'good',
+    `${published}/artifacts/good.tar.gz`,
+    new Bun.CryptoHasher('sha256').update('good').digest('hex')
+  );
+  const pinned = entry('pinned', `https://github.com/a/b/archive/${sha}.tar.gz#path=plugins/c`);
+  write('exclusions.json', {});
+  write('report.json', { listed: 2 });
+  write('marketplace.json', { plugins: [good, pinned] });
+
+  expect(problems(root)).toEqual(['artifacts/orphan.tar.gz is not listed']);
+
+  rmSync(join(root, 'artifacts/orphan.tar.gz'));
+  write('exclusions.json', { pinned: 'asked by the publisher' });
+  write('marketplace.json', {
+    plugins: [
+      { ...good, digest_sha256: 'b'.repeat(64) },
+      { ...pinned, category: '', source: 'https://github.com/a/b/archive/main.tar.gz' },
+      good,
+    ],
+  });
+
+  expect(problems(root)).toEqual([
+    'good: digest does not match artifacts/good.tar.gz',
+    'pinned: is in exclusions.json',
+    'pinned: has no category',
+    'pinned: source is not pinned to a commit',
+    'good: listed twice',
+    'report.json counts 2 plugins, marketplace.json has 3',
+  ]);
+  rmSync(root, { recursive: true, force: true });
+});
+
+test('retries only download failures', () => {
+  expect(transient('wave: Failed reading extension archive: error decoding response body')).toBe(true);
+  expect(transient('wave: Failed to download extension: connection reset')).toBe(true);
+  expect(transient('wave: Extension download returned HTTP 503')).toBe(true);
+  expect(transient('wave: Extension download returned HTTP 404')).toBe(false);
+  expect(transient('wave: Extension declares too many inputs')).toBe(false);
 });

@@ -12,15 +12,15 @@ import {
 } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve, sep } from "node:path";
-import { type Source, TooLarge, delivers, detectLicense, origin, pack } from "./lib";
+import { type Source, TooLarge, delivers, detectLicense, origin, pack, published, transient } from "./lib";
 
 const upstreams = ["anthropics/claude-plugins-official", "anthropics/knowledge-work-plugins"];
-const published = "https://raw.githubusercontent.com/waveos-industries/plugins/main";
 const root = resolve(import.meta.dir, "..");
 const cache = join(root, ".cache");
 const wave = process.env.WAVE_BIN ?? resolve(root, "../waveos/target/debug/wave");
 const refresh = process.argv.includes("--refresh");
 const lockFile = join(root, "sources.lock.json");
+const exclusions: Record<string, string> = JSON.parse(readFileSync(join(root, "exclusions.json"), "utf8"));
 const categories: Record<string, string> = JSON.parse(readFileSync(join(root, "categories.json"), "utf8"));
 
 type Plugin = {
@@ -72,6 +72,8 @@ function tree(repository: string, commit: string): Promise<string> {
     const download = await run([
       "curl",
       "-fsSL",
+      "--retry",
+      "3",
       "--max-filesize",
       "157286400",
       "-o",
@@ -153,8 +155,13 @@ async function preview(listed: Listed, archive: Uint8Array | undefined, project:
     source = join(cache, "staging", listed.source.split("/").pop()!);
     writeFileSync(source, archive);
   }
-  const result = await run([wave, "extension", "preview", source], project);
-  if (result.code !== 0) throw new Error(`refused by WaveOS: ${result.error.split("\n")[0].slice(0, 160)}`);
+  let result = await run([wave, "extension", "preview", source], project);
+  for (let attempt = 1; attempt < 3 && result.code !== 0 && transient(result.error); attempt++)
+    result = await run([wave, "extension", "preview", source], project);
+  if (result.code !== 0) {
+    const reason = result.error.split("\n")[0].replaceAll(realpathSync(project), ".");
+    throw new Error(`refused by WaveOS: ${reason.slice(0, 160)}`);
+  }
   if (!delivers(JSON.parse(result.output))) throw new Error("delivers nothing on WaveOS");
 }
 
@@ -183,7 +190,9 @@ async function main(): Promise<void> {
       for (const plugin of marketplace.plugins as Plugin[]) {
         if (seen.has(plugin.name)) continue;
         seen.add(plugin.name);
-        if (/^[\w-]+$/.test(plugin.name)) queue.push([plugin, { repository, commit }]);
+        if (Object.hasOwn(exclusions, plugin.name))
+          excluded.push({ name: plugin.name, reason: `excluded: ${exclusions[plugin.name]}` });
+        else if (/^[\w-]+$/.test(plugin.name)) queue.push([plugin, { repository, commit }]);
         else excluded.push({ name: plugin.name, reason: "invalid name" });
       }
     }

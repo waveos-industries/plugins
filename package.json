@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "generate": "bun scripts/generate.ts",
-    "test": "bun test scripts"
+    "test": "bun test scripts",
+    "check": "bun scripts/check.ts"
   }
 }
