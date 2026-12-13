@@ -105,7 +105,7 @@
       "description": "Create, connect, and interact with an AlloyDB for PostgreSQL database and data.",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/alloydb-f9b3280.tar.gz",
       "digest_sha256": "12562dc1e7ab9a5b737ebf44efc6e734d94ecf5017234b9802a18770d4e00dc3"
     },
@@ -114,7 +114,7 @@
       "description": "Create, connect, and interact with an AlloyDB Omni database and data.",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/alloydb-omni-37101e3.tar.gz",
       "digest_sha256": "65d6b185777d3e0d83d291c7a98fab147ab75aa7a859d39d0414066a07f9abe6"
     },
@@ -608,7 +608,7 @@
       "description": "Connect and interact with a Cloud SQL for MySQL database and data.",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/cloud-sql-mysql-51aa269.tar.gz",
       "digest_sha256": "3bb26cd248d330bc527896ec42500cf98e324af8b5cd783909c5bffbd05b9362"
     },
@@ -617,7 +617,7 @@
       "description": "Create, connect, and interact with a Cloud SQL for PostgreSQL database and data.",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/cloud-sql-postgresql-1d758bb.tar.gz",
       "digest_sha256": "e50543b8f3311d86361e601ddd6408de1e0a28b96d48ef7a5757c545fbfd4cb3"
     },
@@ -626,7 +626,7 @@
       "description": "Connect to Cloud SQL for SQL Server",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/cloud-sql-sqlserver-7efeaaf.tar.gz",
       "digest_sha256": "8cd04d2498e3381d892d174b5e5f25595312b599f7d3a06fc27e1843232263c8"
     },
@@ -651,7 +651,7 @@
       "description": "Connect Claude Code directly to your CockroachDB clusters for hands-on database work — explore schemas, write optimized SQL, debug queries, and manage distributed database clusters. This plugin provides 14 tools across two active MCP backends (self-hosted MCP Toolbox and managed CockroachDB Cloud MCP Server), three specialized agents (DBA, Developer, Operator), 32 skills across 6 operational domains, and built-in safety hooks.",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/cockroachdb.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/cockroachdb.jpg",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/cockroachdb-6c96c63.tar.gz",
       "digest_sha256": "ebe255b79166fda284913feaa5f4afbafaf5f333a329519d3dc50b8f2a1ee586"
     },
@@ -820,7 +820,7 @@
       "description": "Manage Dataproc clusters and jobs.",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/dataproc-18534a9.tar.gz",
       "digest_sha256": "5e46fbf9a0bc4f6fda67f05a8070582870fdb73626346e6418b03248a908dd89"
     },
@@ -881,7 +881,7 @@
       "description": "Full Domino Data Lab platform support — workspaces, jobs, model deployment, experiment tracking, GenAI tracing, Spark/Ray/Dask, and app deployment for data science teams",
       "category": "development",
       "license": "MIT",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/dominodatalab.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/dominodatalab.jpg",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/dominodatalab-7949e3a.tar.gz",
       "digest_sha256": "1fbadc10610cf78327cd09d76f344ad549d2a3d02bcb7f202fdd50795ee6f8b0"
     },
@@ -1013,7 +1013,7 @@
       "description": "Connect and interact with Firestore databases, collections, and documents.",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/firestore-native-6e6a841.tar.gz",
       "digest_sha256": "81b440ad1d0cb92192836781d854062e6d1e021c6f32c6f5de609b4fab9633df"
     },
@@ -1047,7 +1047,6 @@
       "description": "Work in your GC AI legal knowledge base from Claude: upload documents, run review playbooks, and ask questions grounded in your own files, all as you.",
       "category": "productivity",
       "license": "MIT",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gc-ai-inc.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/gc-ai-efda779.tar.gz",
       "digest_sha256": "841ac43bd539c210c0f855198d84ca749bec2bd1d7a477eea689e9dd1e72aac7"
     },
@@ -1081,7 +1080,7 @@
       "description": "Official Google Cloud Storage (GCS) plugin. Manage buckets and objects, transfer data, and configure MCP, FUSE, IAM, security, lifecycle rules, signed URLs, Terraform, and the CLI.",
       "category": "deployment",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/google-cloud-storage-c7e3eee.tar.gz",
       "digest_sha256": "3148e48b64f7aae7fe7366ac10b80ac3ae92b661b104b836ede3e51e2e1afd87"
     },
@@ -1274,7 +1273,7 @@
       "description": "Connect to Knowledge Catalog to discover, manage, monitor, and govern data and AI artifacts across your data platform",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/knowledge-catalog-6303975.tar.gz",
       "digest_sha256": "0c58ecbffcf7dc73a705104f3dcbd349ec20666849e17a0c73972a3d49c06069"
     },
@@ -1365,7 +1364,7 @@
       "description": "Connect to Looker and interact with your data using LookML.",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/looker-13ed738.tar.gz",
       "digest_sha256": "2518b8bc718c6d90ebb017e1e7006548ad00231b0675119f3acf889c7552b744"
     },
@@ -1695,7 +1694,7 @@
       "description": "Connect, query, and interact with Oracle Databases and their data.",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/oracledb-8d24bdc.tar.gz",
       "digest_sha256": "2f9f73ab6a5b0a0dcfb2515a107a2f408ea0c04f70a1d54e7a33c9f10bcaaa80"
     },
@@ -2284,7 +2283,7 @@
       "description": "Connect and interact with Spanner data using natural language.",
       "category": "database",
       "license": "Apache-2.0",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/gemini-cli-extensions.png",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/custom/google-cloud.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/spanner-d4db42a.tar.gz",
       "digest_sha256": "0e55f2f7775e96b9bfd329a7d4de332bc1d6b4643cd1a6d89f495ff8cedc412c"
     },
@@ -2595,7 +2594,6 @@
       "name": "zocks-advisor",
       "description": "Seven skills for financial advisors built on Zocks meeting intelligence: client behavioral profiles, attrition-risk ranking, held-away asset radar, client journey dossiers, household review packs, next-best-action analysis and a tax opportunity scan. Requires the Zocks connector and a Zocks account.",
       "category": "productivity",
-      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/zocks-communications.png",
       "source": "https://github.com/zocks-communications/zocks-agent-plugins/archive/a3e445c139665055c2f22f25c9a9f8721a7c6355.tar.gz"
     },
     {

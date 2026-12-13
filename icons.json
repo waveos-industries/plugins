@@ -1,1 +1,18 @@
-{}
+{
+  "alloydb": "icons/custom/google-cloud.png",
+  "alloydb-omni": "icons/custom/google-cloud.png",
+  "cloud-sql-mysql": "icons/custom/google-cloud.png",
+  "cloud-sql-postgresql": "icons/custom/google-cloud.png",
+  "cloud-sql-sqlserver": "icons/custom/google-cloud.png",
+  "cockroachdb": "icons/custom/cockroachdb.jpg",
+  "dataproc": "icons/custom/google-cloud.png",
+  "dominodatalab": "icons/custom/dominodatalab.jpg",
+  "firestore-native": "icons/custom/google-cloud.png",
+  "gc-ai": "",
+  "google-cloud-storage": "icons/custom/google-cloud.png",
+  "knowledge-catalog": "icons/custom/google-cloud.png",
+  "looker": "icons/custom/google-cloud.png",
+  "oracledb": "icons/custom/google-cloud.png",
+  "spanner": "icons/custom/google-cloud.png",
+  "zocks-advisor": ""
+}

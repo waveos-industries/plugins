@@ -32,7 +32,7 @@ A plugin shows the GitHub avatar of the organization that owns its repository. P
 | `marketplace.json` | The catalog WaveOS reads. Generated. |
 | `artifacts/` | Copied plugins. Generated. |
 | `icons/github/` | Avatar of the organization that publishes each plugin. Generated. |
-| `icons.json` | Icon overrides, as `"name": "icons/custom/file.png"`. Edited by hand. |
+| `icons.json` | Icon overrides, as `"name": "icons/custom/file.png"`, or `""` for none. Edited by hand. |
 | `sources.lock.json` | The commit of every upstream and plugin. Generated. |
 | `report.json` | Counts and exclusions. Generated. |
 | `categories.json` | Categories for plugins whose marketplace declares none. Edited by hand. |
