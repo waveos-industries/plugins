@@ -39,6 +39,14 @@
       "digest_sha256": "2c8ad35bd8675c9efd15634ceb6314637f2e9c710c82ce7dd2276362fdb2faad"
     },
     {
+      "name": "agent-sdk-dev",
+      "description": "Development kit for working with the Claude Agent SDK",
+      "category": "development",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/agent-sdk-dev-c976f69.tar.gz",
+      "digest_sha256": "eb9a8f37539b8f4ed6e40fd2641df8086aea92a47f515174a06abf868562b3d4"
+    },
+    {
       "name": "agentforce-adlc",
       "description": "Agentforce Agent Development Life Cycle — author, discover, scaffold, deploy, test, and optimize .agent files",
       "category": "development",
@@ -190,6 +198,14 @@
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/appwrite.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/appwrite-ab3c90b.tar.gz",
       "digest_sha256": "d4301ecfe4a05c2a6a211abb1239d62fa0c90118b2f6ae0199c3e5fb78054c3c"
+    },
+    {
+      "name": "asana",
+      "description": "Asana project management integration. Connects Claude Code to Asana's V2 MCP server to create and manage tasks, search projects, update assignments, and track progress. Requires a one-time Asana OAuth app setup — run /asana-setup after installing.",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/asana-c976f69.tar.gz",
+      "digest_sha256": "8ef8c248d399c1663362042cf2961b9adf401ccb9894e25fd0384a257e86587e"
     },
     {
       "name": "astronomer-data-agents",
@@ -656,6 +672,21 @@
       "digest_sha256": "ebe255b79166fda284913feaa5f4afbafaf5f333a329519d3dc50b8f2a1ee586"
     },
     {
+      "name": "code-modernization",
+      "description": "Guided modernization for any legacy codebase: start with /modernize, get an assessment, an interactive map, the business rules mined from the code, and a plan you approve, then an upgrade, a rewrite or a rebuild with independent proof that the new code behaves like the old. Includes security hardening, a one-page report, specialist agents, and an optional live progress pane (early access).",
+      "category": "development",
+      "license": "Apache-2.0",
+      "source": "https://github.com/anthropics/claude-plugins-official/archive/c976f697a0dd0ea98e9836908c6954f490674239.tar.gz#path=plugins/code-modernization"
+    },
+    {
+      "name": "code-review",
+      "description": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring to filter false positives",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/code-review-c976f69.tar.gz",
+      "digest_sha256": "8c18d595dbd92fb781b3c9de796a05a0923ad81a927ac54be54da24376c3959c"
+    },
+    {
       "name": "coderabbit",
       "description": "Your code review partner. CodeRabbit provides external validation using a specialized AI architecture and 40+ integrated static analyzers—offering a different perspective that catches bugs, security vulnerabilities, logic errors, and edge cases. Context-aware analysis via AST parsing and codegraph relationships. Automatically incorporates CLAUDE.md and project coding guidelines into reviews. Useful after writing or modifying code, before commits, when implementing complex or security-sensitive logic, or when a second opinion would increase confidence in the changes. Returns specific findings with suggested fixes that can be applied immediately. Free to use.",
       "category": "productivity",
@@ -663,6 +694,14 @@
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/coderabbitai.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/coderabbit-45bd1ae.tar.gz",
       "digest_sha256": "6aa8216db32b39d2bd43060e926c1c1efc55a494bb25c87804b5d29d27a8e3c8"
+    },
+    {
+      "name": "commit-commands",
+      "description": "Commands for git commit workflows including commit, push, and PR creation",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/commit-commands-c976f69.tar.gz",
+      "digest_sha256": "e94c690b5938dbdec86e594cf169d164a2a2ba7486beb33164b5beca752f65f9"
     },
     {
       "name": "common-room",
@@ -965,6 +1004,14 @@
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/fastly.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/fastly-agent-toolkit-6db70ea.tar.gz",
       "digest_sha256": "7b85b4f1908bcd2985577aca1d7cd374e26713c5794fcfe8ce889ada6495a95b"
+    },
+    {
+      "name": "feature-dev",
+      "description": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
+      "category": "development",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/feature-dev-c976f69.tar.gz",
+      "digest_sha256": "5b82876855f39e129d208a428b6c72b19c79cfa1b1a6148894f6628e23e6f346"
     },
     {
       "name": "fiftyone",
@@ -1369,6 +1416,15 @@
       "digest_sha256": "2518b8bc718c6d90ebb017e1e7006548ad00231b0675119f3acf889c7552b744"
     },
     {
+      "name": "lovable",
+      "description": "Build, iterate on, deploy, and manage Lovable apps from Claude Code. Bundles the official Lovable MCP server (remote, OAuth 2.1) and adds focused commands for the common build/iterate/database workflows, with credit- and publish-safety prompts.",
+      "category": "development",
+      "license": "Apache-2.0",
+      "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/lovablelabs.png",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/lovable-0336e6d.tar.gz",
+      "digest_sha256": "edf2f164792845f6071843c48e864eb014e6c2feeab9415a5453237594d3c525"
+    },
+    {
       "name": "lseg",
       "displayName": "LSEG",
       "description": "Price bonds, analyze yield curves, evaluate FX carry trades, value options, and build macro dashboards using LSEG financial data and analytics.",
@@ -1459,6 +1515,14 @@
       "license": "Apache-2.0",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/mcp-server-dev-c976f69.tar.gz",
       "digest_sha256": "f2be42a12d58d3c2455a560b757724a5fb226b984845fa42fcc917dd8b6ea05d"
+    },
+    {
+      "name": "mcp-tunnels",
+      "description": "Connect Claude to a private MCP server through an Anthropic MCP tunnel. The /create-docker-mcp-tunnel command drives the Docker Compose quickstart end to end: certificates, proxy config, cloudflared, and a verifiable sample server.",
+      "category": "development",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/mcp-tunnels-c976f69.tar.gz",
+      "digest_sha256": "950768d09346ccbf63b66472158410d53aa88fe6ad05c96e18a9ccf9a4a92e0a"
     },
     {
       "name": "mercadopago",
@@ -1836,6 +1900,14 @@
       "digest_sha256": "e59c57ffc3d4d2341aeae306230a1c17499c75395eca8d1573fe3a272157e68b"
     },
     {
+      "name": "pr-review-toolkit",
+      "description": "Comprehensive PR review agents specializing in comments, tests, error handling, type design, code quality, and code simplification",
+      "category": "productivity",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/pr-review-toolkit-c976f69.tar.gz",
+      "digest_sha256": "8578ce2e940e6bc4e6ddd62cc9a9af7e323dc44acc68383bdc1c5fcc988c1260"
+    },
+    {
       "name": "preset-cli-skills",
       "description": "Preset CLI skills for explicit shell, scripting, and CI/CD workflows driven by the `sup` CLI (PyPI package `superset-sup`). Use only for CLI workflows; do not use for MCP-only work or as a substitute for direct API calls when the user wants HTTP/SDK code.",
       "category": "development",
@@ -1950,6 +2022,14 @@
       "icon": "https://raw.githubusercontent.com/waveos-industries/plugins/main/icons/github/railwayapp.png",
       "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/railway-a100f93.tar.gz",
       "digest_sha256": "55e0d0e32f4ff132124e8edae17e07ad4b34eec13d2936f5f55ac06f0b6bdefe"
+    },
+    {
+      "name": "ralph-loop",
+      "description": "Interactive self-referential AI loops for iterative development, implementing the Ralph Wiggum technique. Claude works on the same task repeatedly, seeing its previous work, until completion.",
+      "category": "development",
+      "license": "Apache-2.0",
+      "source": "https://raw.githubusercontent.com/waveos-industries/plugins/main/artifacts/ralph-loop-c976f69.tar.gz",
+      "digest_sha256": "761692e45106c5313f9a2b7554164ebe6ddafc346f2d997048f99bfc738bbe59"
     },
     {
       "name": "rc",

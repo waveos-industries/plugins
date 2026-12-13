@@ -1,15 +1,7 @@
 {
-  "listed": 302,
-  "copied": 250,
+  "listed": 312,
+  "copied": 259,
   "excluded": [
-    {
-      "name": "agent-sdk-dev",
-      "reason": "delivers nothing on WaveOS"
-    },
-    {
-      "name": "asana",
-      "reason": "delivers nothing on WaveOS"
-    },
     {
       "name": "aws-startup-advisor",
       "reason": "refused by WaveOS: wave: Extension package exceeds file count or size limit"
@@ -27,24 +19,12 @@
       "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
     },
     {
-      "name": "code-modernization",
-      "reason": "delivers nothing on WaveOS"
-    },
-    {
-      "name": "code-review",
-      "reason": "delivers nothing on WaveOS"
-    },
-    {
       "name": "code-simplifier",
       "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "codspeed",
       "reason": "refused by WaveOS: wave: Extension archive entry codspeed-59cfc90540bb3717d8acf4ad03f7b5531c8e1a3d/CLAUDE.md has unsupported type Symlink; links and special files are not allowed"
-    },
-    {
-      "name": "commit-commands",
-      "reason": "delivers nothing on WaveOS"
     },
     {
       "name": "context7",
@@ -64,10 +44,6 @@
     },
     {
       "name": "explanatory-output-style",
-      "reason": "delivers nothing on WaveOS"
-    },
-    {
-      "name": "feature-dev",
       "reason": "delivers nothing on WaveOS"
     },
     {
@@ -103,15 +79,7 @@
       "reason": "delivers nothing on WaveOS"
     },
     {
-      "name": "lovable",
-      "reason": "delivers nothing on WaveOS"
-    },
-    {
       "name": "lua-lsp",
-      "reason": "delivers nothing on WaveOS"
-    },
-    {
-      "name": "mcp-tunnels",
       "reason": "delivers nothing on WaveOS"
     },
     {
@@ -123,15 +91,7 @@
       "reason": "refused by WaveOS: wave: Extension declares too many inputs, skills or MCP servers"
     },
     {
-      "name": "pr-review-toolkit",
-      "reason": "delivers nothing on WaveOS"
-    },
-    {
       "name": "pyright-lsp",
-      "reason": "delivers nothing on WaveOS"
-    },
-    {
-      "name": "ralph-loop",
       "reason": "delivers nothing on WaveOS"
     },
     {
