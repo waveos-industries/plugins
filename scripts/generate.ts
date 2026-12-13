@@ -12,7 +12,7 @@ import {
 } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve, sep } from 'node:path';
-import { type Source, TooLarge, detectLicense, origin, pack } from './lib';
+import { type Source, TooLarge, delivers, detectLicense, origin, pack } from './lib';
 
 const upstreams = ['anthropics/claude-plugins-official', 'anthropics/knowledge-work-plugins'];
 const published = 'https://raw.githubusercontent.com/waveos-industries/plugins/main';
@@ -21,15 +21,20 @@ const cache = join(root, '.cache');
 const wave = process.env.WAVE_BIN ?? resolve(root, '../waveos/target/debug/wave');
 const refresh = process.argv.includes('--refresh');
 const lockFile = join(root, 'sources.lock.json');
+const categories: Record<string, string> = JSON.parse(
+  readFileSync(join(root, 'categories.json'), 'utf8')
+);
 
 type Plugin = {
   name: string;
+  displayName?: string;
   description?: string;
   category?: string;
   source: string | Source;
 };
 type Listed = {
   name: string;
+  displayName?: string;
   description?: string;
   category?: string;
   license?: string;
@@ -100,7 +105,15 @@ function read(directory: string, names: string[], within: string): string | unde
   }
 }
 
-const licenseNames = ['LICENSE', 'LICENSE.md', 'LICENSE.txt', 'COPYING'];
+const licenseNames = [
+  'LICENSE',
+  'LICENSE.md',
+  'LICENSE.txt',
+  'LICENCE',
+  'LICENCE.md',
+  'license',
+  'COPYING',
+];
 
 async function candidate(
   plugin: Plugin,
@@ -123,8 +136,9 @@ async function candidate(
   const license = text ? detectLicense(text) : undefined;
   const details = {
     name: plugin.name,
+    displayName: plugin.displayName,
     description: plugin.description,
-    category: plugin.category,
+    category: plugin.category ?? categories[plugin.name],
     license,
   };
   const pointer = {
@@ -165,6 +179,7 @@ async function preview(listed: Listed, archive: Uint8Array | undefined, project:
   const result = await run([wave, 'extension', 'preview', source], project);
   if (result.code !== 0)
     throw new Error(`refused by WaveOS: ${result.error.split('\n')[0].slice(0, 160)}`);
+  if (!delivers(JSON.parse(result.output))) throw new Error('delivers nothing on WaveOS');
 }
 
 async function main(): Promise<void> {
