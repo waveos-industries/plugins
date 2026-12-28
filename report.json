@@ -1,6 +1,6 @@
 {
-  "listed": 348,
-  "copied": 262,
+  "listed": 347,
+  "copied": 261,
   "excluded": [
     {
       "name": "aws-startup-advisor",
@@ -161,6 +161,10 @@
     {
       "name": "typescript-lsp",
       "reason": "delivers nothing on WaveOS"
+    },
+    {
+      "name": "vibe-prospecting",
+      "reason": "download failed"
     },
     {
       "name": "wix",
